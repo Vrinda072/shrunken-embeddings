@@ -12,16 +12,13 @@ import json
 import os
 import time
 
+import sys
+
 import numpy as np
 
-MODELS = {
-    # short name: (Hugging Face id, Matryoshka-trained?, prompt name to use if the model has it)
-    "embeddinggemma": ("google/embeddinggemma-300m", True, "STS"),
-    "qwen3": ("Qwen/Qwen3-Embedding-0.6B", True, None),
-    "mxbai": ("mixedbread-ai/mxbai-embed-large-v1", True, None),
-    "arctic": ("Snowflake/snowflake-arctic-embed-m-v1.5", True, None),
-    "minilm": ("sentence-transformers/all-MiniLM-L6-v2", False, None),  # control: not Matryoshka-trained
-}
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+
+from mrlf.common import MODEL_REGISTRY as MODELS  # noqa: E402
 
 
 def main():

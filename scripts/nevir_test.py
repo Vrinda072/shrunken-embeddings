@@ -16,7 +16,7 @@ import time
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
-from embed import MODELS  # noqa: E402
+from mrlf.common import MODEL_REGISTRY as MODELS  # noqa: E402
 
 DIMS = [1024, 768, 512, 384, 256, 128, 64, 32]
 

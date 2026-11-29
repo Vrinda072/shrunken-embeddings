@@ -9,6 +9,14 @@ import numpy as np
 
 DIMS = [1024, 768, 512, 384, 256, 128, 64, 32]
 MODELS = ["embeddinggemma", "qwen3", "mxbai", "arctic", "minilm"]
+# short name: (Hugging Face id, Matryoshka-trained?, prompt name used for symmetric similarity)
+MODEL_REGISTRY = {
+    "embeddinggemma": ("google/embeddinggemma-300m", True, "STS"),
+    "qwen3": ("Qwen/Qwen3-Embedding-0.6B", True, None),
+    "mxbai": ("mixedbread-ai/mxbai-embed-large-v1", True, None),
+    "arctic": ("Snowflake/snowflake-arctic-embed-m-v1.5", True, None),
+    "minilm": ("sentence-transformers/all-MiniLM-L6-v2", False, None),  # control: not Matryoshka-trained
+}
 
 
 def load_items(path="data/items.jsonl"):
