@@ -48,7 +48,7 @@ def t1_margin():
     margin = json.load(open("results/margin.json"))
     nev = {(r["model"], r["dim"]): r for r in json.load(open("results/nevir.json"))} if os.path.exists("results/nevir.json") else {}
     rows = []
-    for m in MODELS:
+    for m in [m for m in MODELS if any(r["model"] == m for r in margin)]:
         full = max(r["dim"] for r in margin if r["model"] == m)
         for k, d in enumerate([full, 128, 64, 32]):
             cells = []
@@ -70,7 +70,7 @@ def t2_probe():
     base = {(r["category"]): float(r["score"]) for r in csv.DictReader(open("results/baselines.csv"))
             if r["method"] == "tfidf" and r["eval"] == "probe"}
     rows = []
-    for m in MODELS:
+    for m in [m for m in MODELS if any(k[0] == m for k in g)]:
         dims = sorted({d for (mm, d, _) in g if mm == m}, reverse=True)
         for k, d in enumerate([dims[0], 128, 32]):
             cells = [f"{100 * np.mean(g[(m, d, c)]):.1f}$\\pm${100 * np.std(g[(m, d, c)]):.1f}" for c in CATS]
@@ -113,7 +113,7 @@ def t3_ablation():
 def t4_subtype():
     rs = list(csv.DictReader(open("results/exp3_error_analysis.csv")))
     rows = []
-    for m in ["embeddinggemma", "qwen3"]:
+    for m in [m for m in ["embeddinggemma", "qwen3"] if any(r["model"] == m for r in rs)]:
         full = max(int(r["dim"]) for r in rs if r["model"] == m)
         first = True
         for cat in ["numbers", "negation", "quantifiers"]:

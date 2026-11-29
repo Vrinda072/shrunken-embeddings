@@ -124,7 +124,13 @@ def compute_margins(n_boot=1000):
 def fig_margin(out, models=("embeddinggemma", "mxbai", "qwen3"), prefix="figures/"):
     import matplotlib.pyplot as plt
 
-    fig, axes = plt.subplots(1, len(models), figsize=(6.75, 2.05), sharey=True)
+    models = [m for m in models if any(r["model"] == m for r in out)] or \
+        [m for m in dict.fromkeys(r["model"] for r in out) if any(r["model"] == m and r["mrl"] for r in out)][:3]
+    if not models:
+        print("no Matryoshka models found; skipping margin figure")
+        return
+    fig, axes = plt.subplots(1, len(models), figsize=(6.75, 2.05), sharey=True, squeeze=False)
+    axes = axes[0]
     for k, (ax, m) in enumerate(zip(axes, models)):
         dims_all = sorted({r["dim"] for r in out if r["model"] == m})
         for cat, st in STYLE.items():

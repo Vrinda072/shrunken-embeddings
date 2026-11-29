@@ -70,7 +70,7 @@ def main():
         w.writerows(rows)
 
     # short printed summary: EmbeddingGemma sub-types, full size vs 32
-    for model in ("embeddinggemma", "qwen3"):
+    for model in [m for m in ("embeddinggemma", "qwen3") if any(r["model"] == m for r in rows)]:
         full = max(r["dim"] for r in rows if r["model"] == model)
         print(f"\n{model}: pass rate / margin at {full} -> 32")
         for r in rows:
