@@ -1,0 +1,5 @@
+numpy
+scikit-learn
+sentence-transformers>=5.0
+torch
+matplotlib

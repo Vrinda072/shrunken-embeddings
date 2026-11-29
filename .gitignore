@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+embeddings/
+.ipynb_checkpoints/
+data/nevir/
