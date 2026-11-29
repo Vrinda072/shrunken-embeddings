@@ -10,7 +10,7 @@ comparable across sizes. "Retained" = mean margin at d / mean margin at full siz
 
 Figures follow common ML-paper conventions: no in-figure titles (captions carry the
 message), serif text at caption size, size increasing left to right on a log2 axis,
-colour-blind-safe colours plus distinct markers, vector PDF output.
+muted seaborn "deep" colours plus distinct markers, vector PDF output.
 """
 import glob
 import json
@@ -36,6 +36,23 @@ MODEL_STYLE = {
     "mxbai": dict(color="#009E73", marker="D"),
     "qwen3": dict(color="#CC79A7", marker="v"),
 }
+
+
+PALETTES = {
+    # common choices in published ML papers; the topic control is always grey/dashed
+    "deep": ["#C44E52", "#DD8452", "#4C72B0", "#55A868", "#8172B3"],      # seaborn "deep"
+    "set1": ["#E41A1C", "#FF7F00", "#377EB8", "#4DAF4A", "#984EA3"],      # ColorBrewer Set1
+    "tab10": ["#d62728", "#ff7f0e", "#1f77b4", "#2ca02c", "#9467bd"],     # matplotlib/Tableau
+    "okabe": ["#D55E00", "#E69F00", "#0072B2", "#009E73", "#CC79A7"],     # Okabe-Ito
+}
+
+
+def set_palette(name):
+    cols = PALETTES[name]
+    for key, col in zip(["negation", "quantifiers", "numbers", "names"], cols):
+        STYLE[key]["color"] = col
+    for key, col in zip(["embeddinggemma", "arctic", "mxbai", "qwen3"], [cols[2], cols[0], cols[3], cols[4]]):
+        MODEL_STYLE[key]["color"] = col
 
 
 def truncate(x, d):
@@ -104,7 +121,7 @@ def compute_margins(n_boot=1000):
     return out
 
 
-def fig_margin(out, models=("embeddinggemma", "mxbai", "qwen3")):
+def fig_margin(out, models=("embeddinggemma", "mxbai", "qwen3"), prefix="figures/"):
     import matplotlib.pyplot as plt
 
     fig, axes = plt.subplots(1, len(models), figsize=(6.75, 2.05), sharey=True)
@@ -129,11 +146,11 @@ def fig_margin(out, models=("embeddinggemma", "mxbai", "qwen3")):
                columnspacing=1.4)
     fig.subplots_adjust(wspace=0.12)
     for ext in ("pdf", "png"):
-        fig.savefig(f"figures/margin_retained.{ext}")
+        fig.savefig(f"{prefix}margin_retained.{ext}")
     plt.close(fig)
 
 
-def fig_nevir():
+def fig_nevir(prefix="figures/"):
     import matplotlib.pyplot as plt
 
     nev = json.load(open("results/nevir.json"))
@@ -155,11 +172,18 @@ def fig_nevir():
     ax.legend(loc="lower center", ncol=3, bbox_to_anchor=(0.5, 1.0), columnspacing=1.0,
               handlelength=1.5, fontsize=6.5)
     for ext in ("pdf", "png"):
-        fig.savefig(f"figures/nevir.{ext}")
+        fig.savefig(f"{prefix}nevir.{ext}")
     plt.close(fig)
 
 
 def main():
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--palette", choices=sorted(PALETTES), default="deep")
+    ap.add_argument("--prefix", default="figures/", help="output path prefix")
+    args = ap.parse_args()
+    set_palette(args.palette)
     out = compute_margins()
     os.makedirs("results", exist_ok=True)
     json.dump(out, open("results/margin.json", "w"), indent=1)
@@ -168,9 +192,10 @@ def main():
     matplotlib.use("Agg")
     paper_style()
     os.makedirs("figures", exist_ok=True)
-    fig_margin(out)
+    os.makedirs(os.path.dirname(args.prefix) or ".", exist_ok=True)
+    fig_margin(out, prefix=args.prefix)
     if os.path.exists("results/nevir.json"):
-        fig_nevir()
+        fig_nevir(prefix=args.prefix)
     print("wrote results/margin.json, figures/margin_retained.{pdf,png}, figures/nevir.{pdf,png}")
 
 
