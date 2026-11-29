@@ -1,6 +1,6 @@
-# What Embeddings Forget
+# Shrunken Embeddings
 
-**What do shrunken embeddings forget first?**
+**What do Matryoshka embeddings forget first when you truncate them?**
 
 Matryoshka embedding models (e.g. EmbeddingGemma) can be cut short — 768 → 256 → 128 → 64
 numbers — to save storage and compute. Model cards report only overall scores. This project
@@ -48,12 +48,12 @@ Truncation = keep the first *d* numbers and re-normalise. Each model is run once
 | `pass_rate.py` | Is the paraphrase closer than the contrast? | `results/pass_rate.json` |
 | `search_test.py` | Searching 600 near-duplicates, does a same-meaning sentence come first? Is a miss a meaning flip? | `results/search.json` |
 | `probe.py` | Is the change still *stored* (logistic probe on held-out frames, 3 splits)? | `results/probe.json` |
-| `figures.py` | How much of the paraphrase-vs-contrast margin survives each size? | `results/margin.json`, `figures/` |
+| `figures.py` | How much of the paraphrase-vs-contrast margin survives each size? | `results/margin.json`, `figures/*.pdf` (paper) and `*.png` (README) |
 | `nevir_test.py` | Does it hold on real text? (NevIR test split, 1,383 cases) | `results/nevir.json` |
 
 ## First findings
 
-![forgetting curves](figures/forgetting_curves.png)
+![Margin retained vs embedding dimension](figures/margin_retained.png)
 
 1. **Down to ~128 numbers almost nothing is lost; below that, fine-grained meaning goes first.**
    At 32 numbers EmbeddingGemma keeps 40% of its negation margin vs 59% for topic; mxbai
@@ -66,7 +66,7 @@ Truncation = keep the first *d* numbers and re-normalise. Each model is run once
    (21.5% → 19.8%) and then loses about a third (14.3% at 32). All models are below the
    25% random baseline even at full size.
 
-![NevIR](figures/nevir.png)
+![NevIR pairwise accuracy vs embedding dimension](figures/nevir.png)
 
 ## Reproduce
 

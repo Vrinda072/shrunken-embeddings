@@ -5,47 +5,9 @@
   "dim": 768,
   "category": "negation",
   "margin": 0.10576082766056061,
-  "retained": 1.0
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 768,
-  "category": "numbers",
-  "margin": -0.5705544948577881,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 768,
-  "category": "roles",
-  "margin": -0.27243661880493164,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 768,
-  "category": "names",
-  "margin": 0.6020915508270264,
-  "retained": 1.0
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 768,
-  "category": "quantifiers",
-  "margin": 0.11371582001447678,
-  "retained": 1.0
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 768,
-  "category": "topic",
-  "margin": 0.7567208409309387,
-  "retained": 1.0
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
  },
  {
   "model": "arctic",
@@ -53,47 +15,9 @@
   "dim": 512,
   "category": "negation",
   "margin": 0.10631711035966873,
-  "retained": 1.0052598179440644
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 512,
-  "category": "numbers",
-  "margin": -0.5461926460266113,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 512,
-  "category": "roles",
-  "margin": -0.25356408953666687,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 512,
-  "category": "names",
-  "margin": 0.6060088276863098,
-  "retained": 1.006506114981854
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 512,
-  "category": "quantifiers",
-  "margin": 0.10443340241909027,
-  "retained": 0.9183718009138501
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 512,
-  "category": "topic",
-  "margin": 0.782476544380188,
-  "retained": 1.0340359377674386
+  "retained": 1.0052598714828491,
+  "retained_lo": 0.987519383430481,
+  "retained_hi": 1.0351146459579468
  },
  {
   "model": "arctic",
@@ -101,47 +25,9 @@
   "dim": 384,
   "category": "negation",
   "margin": 0.11210425198078156,
-  "retained": 1.0599789587556951
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 384,
-  "category": "numbers",
-  "margin": -0.5279228687286377,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 384,
-  "category": "roles",
-  "margin": -0.24189125001430511,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 384,
-  "category": "names",
-  "margin": 0.6016126275062561,
-  "retained": 0.9992045672786598
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 384,
-  "category": "quantifiers",
-  "margin": 0.10199853032827377,
-  "retained": 0.8969598980624568
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 384,
-  "category": "topic",
-  "margin": 0.7886250019073486,
-  "retained": 1.0421610708344713
+  "retained": 1.05997896194458,
+  "retained_lo": 1.030593752861023,
+  "retained_hi": 1.1198105812072754
  },
  {
   "model": "arctic",
@@ -149,47 +35,9 @@
   "dim": 256,
   "category": "negation",
   "margin": 0.11695663630962372,
-  "retained": 1.105859692068561
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 256,
-  "category": "numbers",
-  "margin": -0.5117117166519165,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 256,
-  "category": "roles",
-  "margin": -0.2273024022579193,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 256,
-  "category": "names",
-  "margin": 0.6171555519104004,
-  "retained": 1.025019452710609
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 256,
-  "category": "quantifiers",
-  "margin": 0.10791507363319397,
-  "retained": 0.9489890994890215
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 256,
-  "category": "topic",
-  "margin": 0.8084443807601929,
-  "retained": 1.0683522073551224
+  "retained": 1.105859637260437,
+  "retained_lo": 1.0548278093338013,
+  "retained_hi": 1.2059118747711182
  },
  {
   "model": "arctic",
@@ -197,47 +45,9 @@
   "dim": 128,
   "category": "negation",
   "margin": 0.1258801519870758,
-  "retained": 1.1902341800036604
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 128,
-  "category": "numbers",
-  "margin": -0.49477726221084595,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 128,
-  "category": "roles",
-  "margin": -0.21556925773620605,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 128,
-  "category": "names",
-  "margin": 0.6009029746055603,
-  "retained": 0.9980259211081214
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 128,
-  "category": "quantifiers",
-  "margin": 0.13043953478336334,
-  "retained": 1.147065859145698
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 128,
-  "category": "topic",
-  "margin": 0.7075595855712891,
-  "retained": 0.9350338292531098
+  "retained": 1.1902341842651367,
+  "retained_lo": 1.0857422351837158,
+  "retained_hi": 1.3842931985855103
  },
  {
   "model": "arctic",
@@ -245,47 +55,9 @@
   "dim": 64,
   "category": "negation",
   "margin": 0.1221248134970665,
-  "retained": 1.1547263405409998
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 64,
-  "category": "numbers",
-  "margin": -0.37022459506988525,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 64,
-  "category": "roles",
-  "margin": -0.1897183060646057,
-  "retained": NaN
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 64,
-  "category": "names",
-  "margin": 0.5210158228874207,
-  "retained": 0.8653431893733752
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 64,
-  "category": "quantifiers",
-  "margin": 0.10484931617975235,
-  "retained": 0.922029284636072
- },
- {
-  "model": "arctic",
-  "mrl": true,
-  "dim": 64,
-  "category": "topic",
-  "margin": 0.6324051022529602,
-  "retained": 0.8357178341684869
+  "retained": 1.1547263860702515,
+  "retained_lo": 1.0206595659255981,
+  "retained_hi": 1.411092758178711
  },
  {
   "model": "arctic",
@@ -293,7 +65,69 @@
   "dim": 32,
   "category": "negation",
   "margin": 0.12045440822839737,
-  "retained": 1.1389321631917992
+  "retained": 1.1389321088790894,
+  "retained_lo": 0.9733852744102478,
+  "retained_hi": 1.4341968297958374
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 768,
+  "category": "numbers",
+  "margin": -0.5705544948577881,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 512,
+  "category": "numbers",
+  "margin": -0.5461926460266113,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 384,
+  "category": "numbers",
+  "margin": -0.5279228687286377,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 256,
+  "category": "numbers",
+  "margin": -0.5117117166519165,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 128,
+  "category": "numbers",
+  "margin": -0.49477726221084595,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 64,
+  "category": "numbers",
+  "margin": -0.37022459506988525,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
  },
  {
   "model": "arctic",
@@ -301,7 +135,69 @@
   "dim": 32,
   "category": "numbers",
   "margin": -0.22892116010189056,
-  "retained": NaN
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 768,
+  "category": "roles",
+  "margin": -0.27243661880493164,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 512,
+  "category": "roles",
+  "margin": -0.25356408953666687,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 384,
+  "category": "roles",
+  "margin": -0.24189125001430511,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 256,
+  "category": "roles",
+  "margin": -0.2273024022579193,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 128,
+  "category": "roles",
+  "margin": -0.21556925773620605,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 64,
+  "category": "roles",
+  "margin": -0.1897183060646057,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
  },
  {
   "model": "arctic",
@@ -309,7 +205,69 @@
   "dim": 32,
   "category": "roles",
   "margin": -0.18944492936134338,
-  "retained": NaN
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 768,
+  "category": "names",
+  "margin": 0.6020915508270264,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 512,
+  "category": "names",
+  "margin": 0.6060088276863098,
+  "retained": 1.006506085395813,
+  "retained_lo": 1.0019582509994507,
+  "retained_hi": 1.0115764141082764
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 384,
+  "category": "names",
+  "margin": 0.6016126275062561,
+  "retained": 0.9992045760154724,
+  "retained_lo": 0.9935926795005798,
+  "retained_hi": 1.0047351121902466
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 256,
+  "category": "names",
+  "margin": 0.6171555519104004,
+  "retained": 1.0250194072723389,
+  "retained_lo": 1.018473744392395,
+  "retained_hi": 1.0316190719604492
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 128,
+  "category": "names",
+  "margin": 0.6009029746055603,
+  "retained": 0.9980258941650391,
+  "retained_lo": 0.98089599609375,
+  "retained_hi": 1.0153050422668457
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 64,
+  "category": "names",
+  "margin": 0.5210158228874207,
+  "retained": 0.8653432130813599,
+  "retained_lo": 0.8392383456230164,
+  "retained_hi": 0.8907024264335632
  },
  {
   "model": "arctic",
@@ -317,7 +275,69 @@
   "dim": 32,
   "category": "names",
   "margin": 0.41048938035964966,
-  "retained": 0.6817723646774414
+  "retained": 0.6817723512649536,
+  "retained_lo": 0.6533854007720947,
+  "retained_hi": 0.7113654017448425
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 768,
+  "category": "quantifiers",
+  "margin": 0.11371582001447678,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 512,
+  "category": "quantifiers",
+  "margin": 0.10443340241909027,
+  "retained": 0.9183717966079712,
+  "retained_lo": 0.910100519657135,
+  "retained_hi": 0.9263665080070496
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 384,
+  "category": "quantifiers",
+  "margin": 0.10199853032827377,
+  "retained": 0.8969599008560181,
+  "retained_lo": 0.8877699375152588,
+  "retained_hi": 0.9064841866493225
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 256,
+  "category": "quantifiers",
+  "margin": 0.10791507363319397,
+  "retained": 0.9489890933036804,
+  "retained_lo": 0.9343897104263306,
+  "retained_hi": 0.9673247337341309
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 128,
+  "category": "quantifiers",
+  "margin": 0.13043953478336334,
+  "retained": 1.1470658779144287,
+  "retained_lo": 1.1033021211624146,
+  "retained_hi": 1.2013072967529297
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 64,
+  "category": "quantifiers",
+  "margin": 0.10484931617975235,
+  "retained": 0.9220292568206787,
+  "retained_lo": 0.8704481720924377,
+  "retained_hi": 0.9834208488464355
  },
  {
   "model": "arctic",
@@ -325,7 +345,69 @@
   "dim": 32,
   "category": "quantifiers",
   "margin": 0.0994989424943924,
-  "retained": 0.8749788945964204
+  "retained": 0.8749788999557495,
+  "retained_lo": 0.8135626912117004,
+  "retained_hi": 0.9517236948013306
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 768,
+  "category": "topic",
+  "margin": 0.7567208409309387,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 512,
+  "category": "topic",
+  "margin": 0.782476544380188,
+  "retained": 1.0340359210968018,
+  "retained_lo": 1.028446912765503,
+  "retained_hi": 1.0396728515625
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 384,
+  "category": "topic",
+  "margin": 0.7886250019073486,
+  "retained": 1.0421611070632935,
+  "retained_lo": 1.034688949584961,
+  "retained_hi": 1.0506123304367065
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 256,
+  "category": "topic",
+  "margin": 0.8084443807601929,
+  "retained": 1.068352222442627,
+  "retained_lo": 1.0593980550765991,
+  "retained_hi": 1.0777907371520996
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 128,
+  "category": "topic",
+  "margin": 0.7075595855712891,
+  "retained": 0.9350338578224182,
+  "retained_lo": 0.9170538783073425,
+  "retained_hi": 0.9524087309837341
+ },
+ {
+  "model": "arctic",
+  "mrl": true,
+  "dim": 64,
+  "category": "topic",
+  "margin": 0.6324051022529602,
+  "retained": 0.8357178568840027,
+  "retained_lo": 0.8176679015159607,
+  "retained_hi": 0.8541587591171265
  },
  {
   "model": "arctic",
@@ -333,7 +415,9 @@
   "dim": 32,
   "category": "topic",
   "margin": 0.5516110062599182,
-  "retained": 0.7289491400571328
+  "retained": 0.7289491295814514,
+  "retained_lo": 0.7006932497024536,
+  "retained_hi": 0.7595911622047424
  },
  {
   "model": "embeddinggemma",
@@ -341,47 +425,9 @@
   "dim": 768,
   "category": "negation",
   "margin": 1.1572989225387573,
-  "retained": 1.0
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 768,
-  "category": "numbers",
-  "margin": 1.9455537796020508,
-  "retained": 1.0
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 768,
-  "category": "roles",
-  "margin": -0.0664028525352478,
-  "retained": NaN
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 768,
-  "category": "names",
-  "margin": 2.2896525859832764,
-  "retained": 1.0
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 768,
-  "category": "quantifiers",
-  "margin": 1.6541935205459595,
-  "retained": 1.0
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 768,
-  "category": "topic",
-  "margin": 2.443972587585449,
-  "retained": 1.0
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
  },
  {
   "model": "embeddinggemma",
@@ -389,47 +435,9 @@
   "dim": 512,
   "category": "negation",
   "margin": 1.1978204250335693,
-  "retained": 1.0350138600370598
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 512,
-  "category": "numbers",
-  "margin": 1.8356620073318481,
-  "retained": 0.9435164561255767
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 512,
-  "category": "roles",
-  "margin": -0.06578235328197479,
-  "retained": NaN
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 512,
-  "category": "names",
-  "margin": 2.2719218730926514,
-  "retained": 0.992256155803213
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 512,
-  "category": "quantifiers",
-  "margin": 1.6639751195907593,
-  "retained": 1.0059132132506308
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 512,
-  "category": "topic",
-  "margin": 2.337740182876587,
-  "retained": 0.9565328984259125
+  "retained": 1.0350139141082764,
+  "retained_lo": 1.0287469625473022,
+  "retained_hi": 1.0412559509277344
  },
  {
   "model": "embeddinggemma",
@@ -437,47 +445,9 @@
   "dim": 384,
   "category": "negation",
   "margin": 1.132918119430542,
-  "retained": 0.9789330114861498
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 384,
-  "category": "numbers",
-  "margin": 1.7486289739608765,
-  "retained": 0.8987821320048763
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 384,
-  "category": "roles",
-  "margin": -0.06147179752588272,
-  "retained": NaN
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 384,
-  "category": "names",
-  "margin": 2.1892199516296387,
-  "retained": 0.9561362999048576
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 384,
-  "category": "quantifiers",
-  "margin": 1.6090660095214844,
-  "retained": 0.972719327899688
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 384,
-  "category": "topic",
-  "margin": 2.3659348487854004,
-  "retained": 0.9680693068341052
+  "retained": 0.9789330363273621,
+  "retained_lo": 0.9703747630119324,
+  "retained_hi": 0.9868546724319458
  },
  {
   "model": "embeddinggemma",
@@ -485,47 +455,9 @@
   "dim": 256,
   "category": "negation",
   "margin": 1.1025803089141846,
-  "retained": 0.9527186861070112
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 256,
-  "category": "numbers",
-  "margin": 1.6634495258331299,
-  "retained": 0.8550005367486561
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 256,
-  "category": "roles",
-  "margin": -0.05337361618876457,
-  "retained": NaN
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 256,
-  "category": "names",
-  "margin": 2.1218180656433105,
-  "retained": 0.926698695964877
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 256,
-  "category": "quantifiers",
-  "margin": 1.566664218902588,
-  "retained": 0.9470864197228369
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 256,
-  "category": "topic",
-  "margin": 2.3232555389404297,
-  "retained": 0.9506062182291973
+  "retained": 0.9527186751365662,
+  "retained_lo": 0.9411874413490295,
+  "retained_hi": 0.9638609886169434
  },
  {
   "model": "embeddinggemma",
@@ -533,47 +465,9 @@
   "dim": 128,
   "category": "negation",
   "margin": 1.0467439889907837,
-  "retained": 0.904471583447559
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 128,
-  "category": "numbers",
-  "margin": 1.5579546689987183,
-  "retained": 0.8007769743159641
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 128,
-  "category": "roles",
-  "margin": -0.04852258786559105,
-  "retained": NaN
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 128,
-  "category": "names",
-  "margin": 2.01930832862854,
-  "retained": 0.8819278265140653
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 128,
-  "category": "quantifiers",
-  "margin": 1.4833379983901978,
-  "retained": 0.8967137036666837
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 128,
-  "category": "topic",
-  "margin": 2.2106261253356934,
-  "retained": 0.9045216532153115
+  "retained": 0.9044715762138367,
+  "retained_lo": 0.8901667594909668,
+  "retained_hi": 0.9195060729980469
  },
  {
   "model": "embeddinggemma",
@@ -581,47 +475,9 @@
   "dim": 64,
   "category": "negation",
   "margin": 0.6755519509315491,
-  "retained": 0.5837315993084969
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 64,
-  "category": "numbers",
-  "margin": 1.399996280670166,
-  "retained": 0.7195875515487037
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 64,
-  "category": "roles",
-  "margin": -0.03754312917590141,
-  "retained": NaN
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 64,
-  "category": "names",
-  "margin": 1.6900378465652466,
-  "retained": 0.7381197728036417
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 64,
-  "category": "quantifiers",
-  "margin": 1.1231908798217773,
-  "retained": 0.6789960581220709
- },
- {
-  "model": "embeddinggemma",
-  "mrl": true,
-  "dim": 64,
-  "category": "topic",
-  "margin": 1.9688464403152466,
-  "retained": 0.8055926855793383
+  "retained": 0.5837315917015076,
+  "retained_lo": 0.5685576796531677,
+  "retained_hi": 0.5979828834533691
  },
  {
   "model": "embeddinggemma",
@@ -629,7 +485,69 @@
   "dim": 32,
   "category": "negation",
   "margin": 0.4595474898815155,
-  "retained": 0.39708625051979646
+  "retained": 0.3970862627029419,
+  "retained_lo": 0.3754453659057617,
+  "retained_hi": 0.41717997193336487
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 768,
+  "category": "numbers",
+  "margin": 1.9455537796020508,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 512,
+  "category": "numbers",
+  "margin": 1.8356620073318481,
+  "retained": 0.9435164332389832,
+  "retained_lo": 0.9381567239761353,
+  "retained_hi": 0.9482476711273193
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 384,
+  "category": "numbers",
+  "margin": 1.7486289739608765,
+  "retained": 0.8987821340560913,
+  "retained_lo": 0.8912665247917175,
+  "retained_hi": 0.9053518772125244
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 256,
+  "category": "numbers",
+  "margin": 1.6634495258331299,
+  "retained": 0.8550005555152893,
+  "retained_lo": 0.8451688885688782,
+  "retained_hi": 0.8641481995582581
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 128,
+  "category": "numbers",
+  "margin": 1.5579546689987183,
+  "retained": 0.8007769584655762,
+  "retained_lo": 0.7869544625282288,
+  "retained_hi": 0.8145178556442261
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 64,
+  "category": "numbers",
+  "margin": 1.399996280670166,
+  "retained": 0.7195875644683838,
+  "retained_lo": 0.7003995180130005,
+  "retained_hi": 0.7390139102935791
  },
  {
   "model": "embeddinggemma",
@@ -637,7 +555,69 @@
   "dim": 32,
   "category": "numbers",
   "margin": 1.172099232673645,
-  "retained": 0.6024501840876326
+  "retained": 0.6024501919746399,
+  "retained_lo": 0.5821742415428162,
+  "retained_hi": 0.624732255935669
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 768,
+  "category": "roles",
+  "margin": -0.0664028525352478,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 512,
+  "category": "roles",
+  "margin": -0.06578235328197479,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 384,
+  "category": "roles",
+  "margin": -0.06147179752588272,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 256,
+  "category": "roles",
+  "margin": -0.05337361618876457,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 128,
+  "category": "roles",
+  "margin": -0.04852258786559105,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 64,
+  "category": "roles",
+  "margin": -0.03754312917590141,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
  },
  {
   "model": "embeddinggemma",
@@ -645,7 +625,69 @@
   "dim": 32,
   "category": "roles",
   "margin": -0.038031913340091705,
-  "retained": NaN
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 768,
+  "category": "names",
+  "margin": 2.2896525859832764,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 512,
+  "category": "names",
+  "margin": 2.2719218730926514,
+  "retained": 0.9922561645507812,
+  "retained_lo": 0.9870911240577698,
+  "retained_hi": 0.9974018931388855
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 384,
+  "category": "names",
+  "margin": 2.1892199516296387,
+  "retained": 0.9561362862586975,
+  "retained_lo": 0.9498639702796936,
+  "retained_hi": 0.9628464579582214
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 256,
+  "category": "names",
+  "margin": 2.1218180656433105,
+  "retained": 0.9266986846923828,
+  "retained_lo": 0.9185749292373657,
+  "retained_hi": 0.9355520606040955
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 128,
+  "category": "names",
+  "margin": 2.01930832862854,
+  "retained": 0.8819278478622437,
+  "retained_lo": 0.8696240782737732,
+  "retained_hi": 0.8952405452728271
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 64,
+  "category": "names",
+  "margin": 1.6900378465652466,
+  "retained": 0.7381197810173035,
+  "retained_lo": 0.7220867872238159,
+  "retained_hi": 0.7549698352813721
  },
  {
   "model": "embeddinggemma",
@@ -653,7 +695,69 @@
   "dim": 32,
   "category": "names",
   "margin": 1.2502001523971558,
-  "retained": 0.5460217676911301
+  "retained": 0.5460217595100403,
+  "retained_lo": 0.5289949774742126,
+  "retained_hi": 0.5643516182899475
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 768,
+  "category": "quantifiers",
+  "margin": 1.6541935205459595,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 512,
+  "category": "quantifiers",
+  "margin": 1.6639751195907593,
+  "retained": 1.005913257598877,
+  "retained_lo": 0.9985545873641968,
+  "retained_hi": 1.0138587951660156
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 384,
+  "category": "quantifiers",
+  "margin": 1.6090660095214844,
+  "retained": 0.9727193117141724,
+  "retained_lo": 0.9641445875167847,
+  "retained_hi": 0.9816394448280334
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 256,
+  "category": "quantifiers",
+  "margin": 1.566664218902588,
+  "retained": 0.9470863938331604,
+  "retained_lo": 0.9357082843780518,
+  "retained_hi": 0.9574937224388123
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 128,
+  "category": "quantifiers",
+  "margin": 1.4833379983901978,
+  "retained": 0.8967136740684509,
+  "retained_lo": 0.8845206499099731,
+  "retained_hi": 0.9077979326248169
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 64,
+  "category": "quantifiers",
+  "margin": 1.1231908798217773,
+  "retained": 0.6789960861206055,
+  "retained_lo": 0.6594894528388977,
+  "retained_hi": 0.6993657350540161
  },
  {
   "model": "embeddinggemma",
@@ -661,7 +765,69 @@
   "dim": 32,
   "category": "quantifiers",
   "margin": 0.8964603543281555,
-  "retained": 0.541931970590891
+  "retained": 0.5419319868087769,
+  "retained_lo": 0.5208040475845337,
+  "retained_hi": 0.5605881810188293
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 768,
+  "category": "topic",
+  "margin": 2.443972587585449,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 512,
+  "category": "topic",
+  "margin": 2.337740182876587,
+  "retained": 0.956532895565033,
+  "retained_lo": 0.9517439603805542,
+  "retained_hi": 0.9616658687591553
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 384,
+  "category": "topic",
+  "margin": 2.3659348487854004,
+  "retained": 0.968069314956665,
+  "retained_lo": 0.9605823159217834,
+  "retained_hi": 0.9756369590759277
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 256,
+  "category": "topic",
+  "margin": 2.3232555389404297,
+  "retained": 0.9506062269210815,
+  "retained_lo": 0.9413468241691589,
+  "retained_hi": 0.9603980183601379
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 128,
+  "category": "topic",
+  "margin": 2.2106261253356934,
+  "retained": 0.904521644115448,
+  "retained_lo": 0.8901633024215698,
+  "retained_hi": 0.9185087084770203
+ },
+ {
+  "model": "embeddinggemma",
+  "mrl": true,
+  "dim": 64,
+  "category": "topic",
+  "margin": 1.9688464403152466,
+  "retained": 0.8055926561355591,
+  "retained_lo": 0.7845109105110168,
+  "retained_hi": 0.8247250914573669
  },
  {
   "model": "embeddinggemma",
@@ -669,7 +835,9 @@
   "dim": 32,
   "category": "topic",
   "margin": 1.448614478111267,
-  "retained": 0.5927294297283597
+  "retained": 0.5927294492721558,
+  "retained_lo": 0.5730835795402527,
+  "retained_hi": 0.6106338500976562
  },
  {
   "model": "minilm",
@@ -677,47 +845,9 @@
   "dim": 384,
   "category": "negation",
   "margin": 0.11049344390630722,
-  "retained": 1.0
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 384,
-  "category": "numbers",
-  "margin": 0.014299489557743073,
-  "retained": 1.0
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 384,
-  "category": "roles",
-  "margin": -0.14481422305107117,
-  "retained": NaN
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 384,
-  "category": "names",
-  "margin": 2.1636106967926025,
-  "retained": 1.0
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 384,
-  "category": "quantifiers",
-  "margin": 0.6532860994338989,
-  "retained": 1.0
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 384,
-  "category": "topic",
-  "margin": 2.3517634868621826,
-  "retained": 1.0
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
  },
  {
   "model": "minilm",
@@ -725,47 +855,9 @@
   "dim": 256,
   "category": "negation",
   "margin": 0.08611072599887848,
-  "retained": 0.7793288267120714
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 256,
-  "category": "numbers",
-  "margin": 0.03512444719672203,
-  "retained": 2.4563427285208506
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 256,
-  "category": "roles",
-  "margin": -0.13702714443206787,
-  "retained": NaN
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 256,
-  "category": "names",
-  "margin": 2.1269662380218506,
-  "retained": 0.9830632845247647
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 256,
-  "category": "quantifiers",
-  "margin": 0.6762155890464783,
-  "retained": 1.035098695093082
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 256,
-  "category": "topic",
-  "margin": 2.3393073081970215,
-  "retained": 0.9947034730597928
+  "retained": 0.7793288230895996,
+  "retained_lo": 0.43161606788635254,
+  "retained_hi": 0.8678012490272522
  },
  {
   "model": "minilm",
@@ -773,47 +865,9 @@
   "dim": 128,
   "category": "negation",
   "margin": 0.026132047176361084,
-  "retained": 0.23650314672533623
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 128,
-  "category": "numbers",
-  "margin": 0.06616955995559692,
-  "retained": 4.627407131450128
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 128,
-  "category": "roles",
-  "margin": -0.13760052621364594,
-  "retained": NaN
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 128,
-  "category": "names",
-  "margin": 2.162348747253418,
-  "retained": 0.999416739092178
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 128,
-  "category": "quantifiers",
-  "margin": 0.5276314616203308,
-  "retained": 0.8076575669948383
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 128,
-  "category": "topic",
-  "margin": 2.108421564102173,
-  "retained": 0.8965278931663803
+  "retained": 0.23650315403938293,
+  "retained_lo": -0.7354063391685486,
+  "retained_hi": 0.4588988125324249
  },
  {
   "model": "minilm",
@@ -821,47 +875,9 @@
   "dim": 64,
   "category": "negation",
   "margin": 0.08430592715740204,
-  "retained": 0.7629948364075714
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 64,
-  "category": "numbers",
-  "margin": 0.12507052719593048,
-  "retained": 8.746502921721824
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 64,
-  "category": "roles",
-  "margin": -0.11921708285808563,
-  "retained": NaN
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 64,
-  "category": "names",
-  "margin": 1.917323350906372,
-  "retained": 0.8861683637211936
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 64,
-  "category": "quantifiers",
-  "margin": 0.5573365092277527,
-  "retained": 0.8531277639470811
- },
- {
-  "model": "minilm",
-  "mrl": false,
-  "dim": 64,
-  "category": "topic",
-  "margin": 1.843967080116272,
-  "retained": 0.7840784544948297
+  "retained": 0.7629948258399963,
+  "retained_lo": 0.5534701347351074,
+  "retained_hi": 1.1336123943328857
  },
  {
   "model": "minilm",
@@ -869,7 +885,49 @@
   "dim": 32,
   "category": "negation",
   "margin": 0.03452115133404732,
-  "retained": 0.31242714602433325
+  "retained": 0.3124271333217621,
+  "retained_lo": -0.18825751543045044,
+  "retained_hi": 0.5301421284675598
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 384,
+  "category": "numbers",
+  "margin": 0.014299489557743073,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 256,
+  "category": "numbers",
+  "margin": 0.03512444719672203,
+  "retained": 2.4563426971435547,
+  "retained_lo": -5.194778919219971,
+  "retained_hi": 11.977055549621582
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 128,
+  "category": "numbers",
+  "margin": 0.06616955995559692,
+  "retained": 4.627407073974609,
+  "retained_lo": -15.270116806030273,
+  "retained_hi": 25.70609474182129
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 64,
+  "category": "numbers",
+  "margin": 0.12507052719593048,
+  "retained": 8.746502876281738,
+  "retained_lo": -34.767154693603516,
+  "retained_hi": 60.54463577270508
  },
  {
   "model": "minilm",
@@ -877,7 +935,49 @@
   "dim": 32,
   "category": "numbers",
   "margin": 0.068117156624794,
-  "retained": 4.763607564432889
+  "retained": 4.763607501983643,
+  "retained_lo": -14.311134338378906,
+  "retained_hi": 29.31084442138672
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 384,
+  "category": "roles",
+  "margin": -0.14481422305107117,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 256,
+  "category": "roles",
+  "margin": -0.13702714443206787,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 128,
+  "category": "roles",
+  "margin": -0.13760052621364594,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 64,
+  "category": "roles",
+  "margin": -0.11921708285808563,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
  },
  {
   "model": "minilm",
@@ -885,7 +985,49 @@
   "dim": 32,
   "category": "roles",
   "margin": -0.10360174626111984,
-  "retained": NaN
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 384,
+  "category": "names",
+  "margin": 2.1636106967926025,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 256,
+  "category": "names",
+  "margin": 2.1269662380218506,
+  "retained": 0.983063280582428,
+  "retained_lo": 0.9744516611099243,
+  "retained_hi": 0.991298496723175
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 128,
+  "category": "names",
+  "margin": 2.162348747253418,
+  "retained": 0.9994167685508728,
+  "retained_lo": 0.9841758608818054,
+  "retained_hi": 1.0136582851409912
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 64,
+  "category": "names",
+  "margin": 1.917323350906372,
+  "retained": 0.886168360710144,
+  "retained_lo": 0.865486204624176,
+  "retained_hi": 0.9055970311164856
  },
  {
   "model": "minilm",
@@ -893,7 +1035,49 @@
   "dim": 32,
   "category": "names",
   "margin": 1.6451936960220337,
-  "retained": 0.7603926614251423
+  "retained": 0.7603926658630371,
+  "retained_lo": 0.736760675907135,
+  "retained_hi": 0.7865827083587646
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 384,
+  "category": "quantifiers",
+  "margin": 0.6532860994338989,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 256,
+  "category": "quantifiers",
+  "margin": 0.6762155890464783,
+  "retained": 1.035098671913147,
+  "retained_lo": 1.0234488248825073,
+  "retained_hi": 1.0478647947311401
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 128,
+  "category": "quantifiers",
+  "margin": 0.5276314616203308,
+  "retained": 0.8076575398445129,
+  "retained_lo": 0.7884156107902527,
+  "retained_hi": 0.8254951238632202
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 64,
+  "category": "quantifiers",
+  "margin": 0.5573365092277527,
+  "retained": 0.8531277775764465,
+  "retained_lo": 0.8231236934661865,
+  "retained_hi": 0.8848414421081543
  },
  {
   "model": "minilm",
@@ -901,7 +1085,49 @@
   "dim": 32,
   "category": "quantifiers",
   "margin": 0.44711628556251526,
-  "retained": 0.6844111423003814
+  "retained": 0.6844111680984497,
+  "retained_lo": 0.6533979773521423,
+  "retained_hi": 0.7183957099914551
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 384,
+  "category": "topic",
+  "margin": 2.3517634868621826,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 256,
+  "category": "topic",
+  "margin": 2.3393073081970215,
+  "retained": 0.994703471660614,
+  "retained_lo": 0.9871514439582825,
+  "retained_hi": 1.0022932291030884
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 128,
+  "category": "topic",
+  "margin": 2.108421564102173,
+  "retained": 0.896527886390686,
+  "retained_lo": 0.8809378743171692,
+  "retained_hi": 0.91117262840271
+ },
+ {
+  "model": "minilm",
+  "mrl": false,
+  "dim": 64,
+  "category": "topic",
+  "margin": 1.843967080116272,
+  "retained": 0.7840784788131714,
+  "retained_lo": 0.7661039233207703,
+  "retained_hi": 0.801424503326416
  },
  {
   "model": "minilm",
@@ -909,7 +1135,9 @@
   "dim": 32,
   "category": "topic",
   "margin": 1.6273308992385864,
-  "retained": 0.6919619716563576
+  "retained": 0.691961944103241,
+  "retained_lo": 0.667151927947998,
+  "retained_hi": 0.7169537544250488
  },
  {
   "model": "mxbai",
@@ -917,47 +1145,9 @@
   "dim": 1024,
   "category": "negation",
   "margin": 1.3704363107681274,
-  "retained": 1.0
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 1024,
-  "category": "numbers",
-  "margin": 1.090511441230774,
-  "retained": 1.0
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 1024,
-  "category": "roles",
-  "margin": -0.09771968424320221,
-  "retained": NaN
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 1024,
-  "category": "names",
-  "margin": 1.7122098207473755,
-  "retained": 1.0
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 1024,
-  "category": "quantifiers",
-  "margin": 1.455737590789795,
-  "retained": 1.0
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 1024,
-  "category": "topic",
-  "margin": 2.8061482906341553,
-  "retained": 1.0
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
  },
  {
   "model": "mxbai",
@@ -965,47 +1155,9 @@
   "dim": 768,
   "category": "negation",
   "margin": 1.3527575731277466,
-  "retained": 0.9870999202943828
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 768,
-  "category": "numbers",
-  "margin": 1.089062213897705,
-  "retained": 0.9986710571954814
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 768,
-  "category": "roles",
-  "margin": -0.0968889519572258,
-  "retained": NaN
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 768,
-  "category": "names",
-  "margin": 1.6831459999084473,
-  "retained": 0.9830255495052341
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 768,
-  "category": "quantifiers",
-  "margin": 1.4445492029190063,
-  "retained": 0.9923142825042263
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 768,
-  "category": "topic",
-  "margin": 2.767993450164795,
-  "retained": 0.9864031275194164
+  "retained": 0.9870999455451965,
+  "retained_lo": 0.9820098876953125,
+  "retained_hi": 0.9916971325874329
  },
  {
   "model": "mxbai",
@@ -1013,47 +1165,9 @@
   "dim": 512,
   "category": "negation",
   "margin": 1.327155351638794,
-  "retained": 0.9684181170702675
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 512,
-  "category": "numbers",
-  "margin": 1.0602506399154663,
-  "retained": 0.9722508172118262
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 512,
-  "category": "roles",
-  "margin": -0.09512545168399811,
-  "retained": NaN
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 512,
-  "category": "names",
-  "margin": 1.6479681730270386,
-  "retained": 0.9624802714352523
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 512,
-  "category": "quantifiers",
-  "margin": 1.3701168298721313,
-  "retained": 0.9411839321458952
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 512,
-  "category": "topic",
-  "margin": 2.641174793243408,
-  "retained": 0.9412099859649737
+  "retained": 0.9684181213378906,
+  "retained_lo": 0.9624389410018921,
+  "retained_hi": 0.9740689992904663
  },
  {
   "model": "mxbai",
@@ -1061,47 +1175,9 @@
   "dim": 384,
   "category": "negation",
   "margin": 1.3148300647735596,
-  "retained": 0.9594244215819117
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 384,
-  "category": "numbers",
-  "margin": 1.053910732269287,
-  "retained": 0.9664371160377937
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 384,
-  "category": "roles",
-  "margin": -0.09486053138971329,
-  "retained": NaN
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 384,
-  "category": "names",
-  "margin": 1.6272906064987183,
-  "retained": 0.9504037336898405
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 384,
-  "category": "quantifiers",
-  "margin": 1.368895411491394,
-  "retained": 0.9403448946789335
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 384,
-  "category": "topic",
-  "margin": 2.5787136554718018,
-  "retained": 0.918951312757974
+  "retained": 0.9594244360923767,
+  "retained_lo": 0.9522790312767029,
+  "retained_hi": 0.9667938947677612
  },
  {
   "model": "mxbai",
@@ -1109,47 +1185,9 @@
   "dim": 256,
   "category": "negation",
   "margin": 1.2755171060562134,
-  "retained": 0.9307379671962195
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 256,
-  "category": "numbers",
-  "margin": 1.0081933736801147,
-  "retained": 0.9245142559368719
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 256,
-  "category": "roles",
-  "margin": -0.09263058006763458,
-  "retained": NaN
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 256,
-  "category": "names",
-  "margin": 1.641501784324646,
-  "retained": 0.9587036380904149
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 256,
-  "category": "quantifiers",
-  "margin": 1.3014874458312988,
-  "retained": 0.8940398695929743
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 256,
-  "category": "topic",
-  "margin": 2.41129994392395,
-  "retained": 0.8592917031405443
+  "retained": 0.9307379722595215,
+  "retained_lo": 0.9223474860191345,
+  "retained_hi": 0.9395478367805481
  },
  {
   "model": "mxbai",
@@ -1157,47 +1195,9 @@
   "dim": 128,
   "category": "negation",
   "margin": 1.2377550601959229,
-  "retained": 0.9031832055749917
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 128,
-  "category": "numbers",
-  "margin": 0.9394862651824951,
-  "retained": 0.8615097739113781
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 128,
-  "category": "roles",
-  "margin": -0.08524381369352341,
-  "retained": NaN
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 128,
-  "category": "names",
-  "margin": 1.4912396669387817,
-  "retained": 0.8709444653739103
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 128,
-  "category": "quantifiers",
-  "margin": 1.2352842092514038,
-  "retained": 0.8485624174760875
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 128,
-  "category": "topic",
-  "margin": 2.2497074604034424,
-  "retained": 0.8017065484073317
+  "retained": 0.9031832218170166,
+  "retained_lo": 0.890317440032959,
+  "retained_hi": 0.9167830944061279
  },
  {
   "model": "mxbai",
@@ -1205,47 +1205,9 @@
   "dim": 64,
   "category": "negation",
   "margin": 1.0403871536254883,
-  "retained": 0.7591649064248399
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 64,
-  "category": "numbers",
-  "margin": 0.7780349254608154,
-  "retained": 0.7134587460932175
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 64,
-  "category": "roles",
-  "margin": -0.07491258531808853,
-  "retained": NaN
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 64,
-  "category": "names",
-  "margin": 1.3056741952896118,
-  "retained": 0.7625667015037259
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 64,
-  "category": "quantifiers",
-  "margin": 0.9423661231994629,
-  "retained": 0.6473461488950025
- },
- {
-  "model": "mxbai",
-  "mrl": true,
-  "dim": 64,
-  "category": "topic",
-  "margin": 1.8731660842895508,
-  "retained": 0.6675221300818134
+  "retained": 0.7591649293899536,
+  "retained_lo": 0.741618812084198,
+  "retained_hi": 0.7769604325294495
  },
  {
   "model": "mxbai",
@@ -1253,7 +1215,79 @@
   "dim": 32,
   "category": "negation",
   "margin": 0.6365857124328613,
-  "retained": 0.4645131681282263
+  "retained": 0.4645131826400757,
+  "retained_lo": 0.4461577832698822,
+  "retained_hi": 0.48305177688598633
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 1024,
+  "category": "numbers",
+  "margin": 1.090511441230774,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 768,
+  "category": "numbers",
+  "margin": 1.089062213897705,
+  "retained": 0.9986710548400879,
+  "retained_lo": 0.9943658709526062,
+  "retained_hi": 1.002933382987976
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 512,
+  "category": "numbers",
+  "margin": 1.0602506399154663,
+  "retained": 0.9722508192062378,
+  "retained_lo": 0.9645946025848389,
+  "retained_hi": 0.9802993535995483
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 384,
+  "category": "numbers",
+  "margin": 1.053910732269287,
+  "retained": 0.9664371013641357,
+  "retained_lo": 0.9576946496963501,
+  "retained_hi": 0.9759722948074341
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 256,
+  "category": "numbers",
+  "margin": 1.0081933736801147,
+  "retained": 0.9245142340660095,
+  "retained_lo": 0.9134753942489624,
+  "retained_hi": 0.93573397397995
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 128,
+  "category": "numbers",
+  "margin": 0.9394862651824951,
+  "retained": 0.8615097999572754,
+  "retained_lo": 0.8427346348762512,
+  "retained_hi": 0.8803560137748718
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 64,
+  "category": "numbers",
+  "margin": 0.7780349254608154,
+  "retained": 0.7134587168693542,
+  "retained_lo": 0.6893460750579834,
+  "retained_hi": 0.7369937896728516
  },
  {
   "model": "mxbai",
@@ -1261,7 +1295,79 @@
   "dim": 32,
   "category": "numbers",
   "margin": 0.7189530730247498,
-  "retained": 0.6592806327766029
+  "retained": 0.6592806577682495,
+  "retained_lo": 0.6298128962516785,
+  "retained_hi": 0.6887478828430176
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 1024,
+  "category": "roles",
+  "margin": -0.09771968424320221,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 768,
+  "category": "roles",
+  "margin": -0.0968889519572258,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 512,
+  "category": "roles",
+  "margin": -0.09512545168399811,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 384,
+  "category": "roles",
+  "margin": -0.09486053138971329,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 256,
+  "category": "roles",
+  "margin": -0.09263058006763458,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 128,
+  "category": "roles",
+  "margin": -0.08524381369352341,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 64,
+  "category": "roles",
+  "margin": -0.07491258531808853,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
  },
  {
   "model": "mxbai",
@@ -1269,7 +1375,79 @@
   "dim": 32,
   "category": "roles",
   "margin": -0.06275979429483414,
-  "retained": NaN
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 1024,
+  "category": "names",
+  "margin": 1.7122098207473755,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 768,
+  "category": "names",
+  "margin": 1.6831459999084473,
+  "retained": 0.9830255508422852,
+  "retained_lo": 0.9785031080245972,
+  "retained_hi": 0.9873960614204407
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 512,
+  "category": "names",
+  "margin": 1.6479681730270386,
+  "retained": 0.9624802470207214,
+  "retained_lo": 0.9537709355354309,
+  "retained_hi": 0.9709522724151611
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 384,
+  "category": "names",
+  "margin": 1.6272906064987183,
+  "retained": 0.9504037499427795,
+  "retained_lo": 0.9405971765518188,
+  "retained_hi": 0.959713339805603
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 256,
+  "category": "names",
+  "margin": 1.641501784324646,
+  "retained": 0.9587036371231079,
+  "retained_lo": 0.946243405342102,
+  "retained_hi": 0.970653235912323
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 128,
+  "category": "names",
+  "margin": 1.4912396669387817,
+  "retained": 0.8709444403648376,
+  "retained_lo": 0.8569301962852478,
+  "retained_hi": 0.8859440684318542
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 64,
+  "category": "names",
+  "margin": 1.3056741952896118,
+  "retained": 0.7625666856765747,
+  "retained_lo": 0.7449349164962769,
+  "retained_hi": 0.7800986170768738
  },
  {
   "model": "mxbai",
@@ -1277,7 +1455,79 @@
   "dim": 32,
   "category": "names",
   "margin": 1.1722283363342285,
-  "retained": 0.6846289059494786
+  "retained": 0.6846289038658142,
+  "retained_lo": 0.6618723273277283,
+  "retained_hi": 0.7073455452919006
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 1024,
+  "category": "quantifiers",
+  "margin": 1.455737590789795,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 768,
+  "category": "quantifiers",
+  "margin": 1.4445492029190063,
+  "retained": 0.9923142790794373,
+  "retained_lo": 0.9884766340255737,
+  "retained_hi": 0.9961376190185547
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 512,
+  "category": "quantifiers",
+  "margin": 1.3701168298721313,
+  "retained": 0.9411839246749878,
+  "retained_lo": 0.9358121752738953,
+  "retained_hi": 0.9467216730117798
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 384,
+  "category": "quantifiers",
+  "margin": 1.368895411491394,
+  "retained": 0.9403448700904846,
+  "retained_lo": 0.9337508082389832,
+  "retained_hi": 0.9470098614692688
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 256,
+  "category": "quantifiers",
+  "margin": 1.3014874458312988,
+  "retained": 0.8940398693084717,
+  "retained_lo": 0.8869332075119019,
+  "retained_hi": 0.9012938141822815
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 128,
+  "category": "quantifiers",
+  "margin": 1.2352842092514038,
+  "retained": 0.8485624194145203,
+  "retained_lo": 0.8349254131317139,
+  "retained_hi": 0.8626654148101807
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 64,
+  "category": "quantifiers",
+  "margin": 0.9423661231994629,
+  "retained": 0.6473461389541626,
+  "retained_lo": 0.6311751008033752,
+  "retained_hi": 0.6668738722801208
  },
  {
   "model": "mxbai",
@@ -1285,7 +1535,79 @@
   "dim": 32,
   "category": "quantifiers",
   "margin": 0.5745038390159607,
-  "retained": 0.39464793837210027
+  "retained": 0.3946479260921478,
+  "retained_lo": 0.37697380781173706,
+  "retained_hi": 0.4131677746772766
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 1024,
+  "category": "topic",
+  "margin": 2.8061482906341553,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 768,
+  "category": "topic",
+  "margin": 2.767993450164795,
+  "retained": 0.9864031076431274,
+  "retained_lo": 0.982286810874939,
+  "retained_hi": 0.990583062171936
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 512,
+  "category": "topic",
+  "margin": 2.641174793243408,
+  "retained": 0.9412099719047546,
+  "retained_lo": 0.9354069828987122,
+  "retained_hi": 0.9473738670349121
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 384,
+  "category": "topic",
+  "margin": 2.5787136554718018,
+  "retained": 0.9189513325691223,
+  "retained_lo": 0.9123669862747192,
+  "retained_hi": 0.9261597990989685
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 256,
+  "category": "topic",
+  "margin": 2.41129994392395,
+  "retained": 0.8592917323112488,
+  "retained_lo": 0.8503739833831787,
+  "retained_hi": 0.8688111305236816
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 128,
+  "category": "topic",
+  "margin": 2.2497074604034424,
+  "retained": 0.8017065525054932,
+  "retained_lo": 0.7874226570129395,
+  "retained_hi": 0.8169877529144287
+ },
+ {
+  "model": "mxbai",
+  "mrl": true,
+  "dim": 64,
+  "category": "topic",
+  "margin": 1.8731660842895508,
+  "retained": 0.667522132396698,
+  "retained_lo": 0.6517388820648193,
+  "retained_hi": 0.6846854090690613
  },
  {
   "model": "mxbai",
@@ -1293,7 +1615,9 @@
   "dim": 32,
   "category": "topic",
   "margin": 1.6113733053207397,
-  "retained": 0.5742295625284254
+  "retained": 0.5742295384407043,
+  "retained_lo": 0.5537999868392944,
+  "retained_hi": 0.5965768098831177
  },
  {
   "model": "qwen3",
@@ -1301,47 +1625,9 @@
   "dim": 1024,
   "category": "negation",
   "margin": 0.8585208058357239,
-  "retained": 1.0
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 1024,
-  "category": "numbers",
-  "margin": 0.34074631333351135,
-  "retained": 1.0
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 1024,
-  "category": "roles",
-  "margin": -0.29427477717399597,
-  "retained": NaN
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 1024,
-  "category": "names",
-  "margin": 1.3199808597564697,
-  "retained": 1.0
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 1024,
-  "category": "quantifiers",
-  "margin": 0.9339929223060608,
-  "retained": 1.0
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 1024,
-  "category": "topic",
-  "margin": 2.109140634536743,
-  "retained": 1.0
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
  },
  {
   "model": "qwen3",
@@ -1349,47 +1635,9 @@
   "dim": 768,
   "category": "negation",
   "margin": 0.8755462765693665,
-  "retained": 1.0198311684678034
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 768,
-  "category": "numbers",
-  "margin": 0.26059606671333313,
-  "retained": 0.7647802970013947
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 768,
-  "category": "roles",
-  "margin": -0.2925790548324585,
-  "retained": NaN
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 768,
-  "category": "names",
-  "margin": 1.1768752336502075,
-  "retained": 0.8915850748527789
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 768,
-  "category": "quantifiers",
-  "margin": 0.9357002973556519,
-  "retained": 1.0018280385309297
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 768,
-  "category": "topic",
-  "margin": 1.9936312437057495,
-  "retained": 0.9452339076211651
+  "retained": 1.0198311805725098,
+  "retained_lo": 1.0154707431793213,
+  "retained_hi": 1.0242102146148682
  },
  {
   "model": "qwen3",
@@ -1397,47 +1645,9 @@
   "dim": 512,
   "category": "negation",
   "margin": 0.8369402885437012,
-  "retained": 0.9748631400132286
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 512,
-  "category": "numbers",
-  "margin": 0.1235579177737236,
-  "retained": 0.3626096980036557
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 512,
-  "category": "roles",
-  "margin": -0.27918264269828796,
-  "retained": NaN
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 512,
-  "category": "names",
-  "margin": 1.0410748720169067,
-  "retained": 0.7887045212223609
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 512,
-  "category": "quantifiers",
-  "margin": 0.877243161201477,
-  "retained": 0.9392396240386205
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 512,
-  "category": "topic",
-  "margin": 1.9329543113708496,
-  "retained": 0.9164653507305872
+  "retained": 0.9748631119728088,
+  "retained_lo": 0.9674908518791199,
+  "retained_hi": 0.9820401668548584
  },
  {
   "model": "qwen3",
@@ -1445,47 +1655,9 @@
   "dim": 384,
   "category": "negation",
   "margin": 0.8091914057731628,
-  "retained": 0.9425414040903277
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 384,
-  "category": "numbers",
-  "margin": 0.0971699208021164,
-  "retained": 0.2851679299227213
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 384,
-  "category": "roles",
-  "margin": -0.26088181138038635,
-  "retained": NaN
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 384,
-  "category": "names",
-  "margin": 1.0610896348953247,
-  "retained": 0.8038674402378007
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 384,
-  "category": "quantifiers",
-  "margin": 0.885074257850647,
-  "retained": 0.9476241593623301
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 384,
-  "category": "topic",
-  "margin": 1.9627671241760254,
-  "retained": 0.9306004028541854
+  "retained": 0.9425414204597473,
+  "retained_lo": 0.9323729872703552,
+  "retained_hi": 0.9522601366043091
  },
  {
   "model": "qwen3",
@@ -1493,47 +1665,9 @@
   "dim": 256,
   "category": "negation",
   "margin": 0.7688145041465759,
-  "retained": 0.8955106258585968
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 256,
-  "category": "numbers",
-  "margin": 0.10840189456939697,
-  "retained": 0.31813079211013134
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 256,
-  "category": "roles",
-  "margin": -0.2309321016073227,
-  "retained": NaN
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 256,
-  "category": "names",
-  "margin": 1.1278146505355835,
-  "retained": 0.8544174274948654
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 256,
-  "category": "quantifiers",
-  "margin": 0.8467959761619568,
-  "retained": 0.906640677823541
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 256,
-  "category": "topic",
-  "margin": 1.9415584802627563,
-  "retained": 0.920544817386824
+  "retained": 0.8955106139183044,
+  "retained_lo": 0.8794237971305847,
+  "retained_hi": 0.9122489094734192
  },
  {
   "model": "qwen3",
@@ -1541,47 +1675,9 @@
   "dim": 128,
   "category": "negation",
   "margin": 0.7049528360366821,
-  "retained": 0.821124929349206
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 128,
-  "category": "numbers",
-  "margin": 0.06447096168994904,
-  "retained": 0.1892051628064042
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 128,
-  "category": "roles",
-  "margin": -0.18961594998836517,
-  "retained": NaN
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 128,
-  "category": "names",
-  "margin": 0.9343905448913574,
-  "retained": 0.7078818893356894
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 128,
-  "category": "quantifiers",
-  "margin": 0.7669548988342285,
-  "retained": 0.8211570778722717
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 128,
-  "category": "topic",
-  "margin": 1.7989628314971924,
-  "retained": 0.8529364054911971
+  "retained": 0.8211249113082886,
+  "retained_lo": 0.8043487668037415,
+  "retained_hi": 0.8372048735618591
  },
  {
   "model": "qwen3",
@@ -1589,47 +1685,9 @@
   "dim": 64,
   "category": "negation",
   "margin": 0.5908271074295044,
-  "retained": 0.688191949936922
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 64,
-  "category": "numbers",
-  "margin": 0.05116688832640648,
-  "retained": 0.15016123821221214
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 64,
-  "category": "roles",
-  "margin": -0.1613917350769043,
-  "retained": NaN
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 64,
-  "category": "names",
-  "margin": 0.8701450824737549,
-  "retained": 0.6592103787279859
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 64,
-  "category": "quantifiers",
-  "margin": 0.6142710447311401,
-  "retained": 0.6576827618934025
- },
- {
-  "model": "qwen3",
-  "mrl": true,
-  "dim": 64,
-  "category": "topic",
-  "margin": 1.6941477060317993,
-  "retained": 0.8032407504224611
+  "retained": 0.6881919503211975,
+  "retained_lo": 0.6669589281082153,
+  "retained_hi": 0.7078262567520142
  },
  {
   "model": "qwen3",
@@ -1637,7 +1695,79 @@
   "dim": 32,
   "category": "negation",
   "margin": 0.49141159653663635,
-  "retained": 0.5723933458528981
+  "retained": 0.5723933577537537,
+  "retained_lo": 0.5468975901603699,
+  "retained_hi": 0.5981424450874329
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 1024,
+  "category": "numbers",
+  "margin": 0.34074631333351135,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 768,
+  "category": "numbers",
+  "margin": 0.26059606671333313,
+  "retained": 0.7647802829742432,
+  "retained_lo": 0.703133761882782,
+  "retained_hi": 0.8062261939048767
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 512,
+  "category": "numbers",
+  "margin": 0.1235579177737236,
+  "retained": 0.3626096844673157,
+  "retained_lo": 0.2060079127550125,
+  "retained_hi": 0.4632061719894409
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 384,
+  "category": "numbers",
+  "margin": 0.0971699208021164,
+  "retained": 0.285167932510376,
+  "retained_lo": 0.10615984350442886,
+  "retained_hi": 0.39886054396629333
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 256,
+  "category": "numbers",
+  "margin": 0.10840189456939697,
+  "retained": 0.3181307911872864,
+  "retained_lo": 0.16250476241111755,
+  "retained_hi": 0.41831567883491516
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 128,
+  "category": "numbers",
+  "margin": 0.06447096168994904,
+  "retained": 0.18920516967773438,
+  "retained_lo": 0.030699271708726883,
+  "retained_hi": 0.29465407133102417
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 64,
+  "category": "numbers",
+  "margin": 0.05116688832640648,
+  "retained": 0.1501612365245819,
+  "retained_lo": 0.015329494141042233,
+  "retained_hi": 0.23666857182979584
  },
  {
   "model": "qwen3",
@@ -1645,7 +1775,79 @@
   "dim": 32,
   "category": "numbers",
   "margin": 0.021306348964571953,
-  "retained": 0.0625284797834863
+  "retained": 0.06252847611904144,
+  "retained_lo": -0.05552985891699791,
+  "retained_hi": 0.1436128318309784
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 1024,
+  "category": "roles",
+  "margin": -0.29427477717399597,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 768,
+  "category": "roles",
+  "margin": -0.2925790548324585,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 512,
+  "category": "roles",
+  "margin": -0.27918264269828796,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 384,
+  "category": "roles",
+  "margin": -0.26088181138038635,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 256,
+  "category": "roles",
+  "margin": -0.2309321016073227,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 128,
+  "category": "roles",
+  "margin": -0.18961594998836517,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 64,
+  "category": "roles",
+  "margin": -0.1613917350769043,
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
  },
  {
   "model": "qwen3",
@@ -1653,7 +1855,79 @@
   "dim": 32,
   "category": "roles",
   "margin": -0.11732959747314453,
-  "retained": NaN
+  "retained": NaN,
+  "retained_lo": NaN,
+  "retained_hi": NaN
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 1024,
+  "category": "names",
+  "margin": 1.3199808597564697,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 768,
+  "category": "names",
+  "margin": 1.1768752336502075,
+  "retained": 0.8915850520133972,
+  "retained_lo": 0.8827982544898987,
+  "retained_hi": 0.8998337388038635
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 512,
+  "category": "names",
+  "margin": 1.0410748720169067,
+  "retained": 0.788704514503479,
+  "retained_lo": 0.7752296328544617,
+  "retained_hi": 0.803169846534729
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 384,
+  "category": "names",
+  "margin": 1.0610896348953247,
+  "retained": 0.8038674592971802,
+  "retained_lo": 0.7853208780288696,
+  "retained_hi": 0.8229299783706665
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 256,
+  "category": "names",
+  "margin": 1.1278146505355835,
+  "retained": 0.8544174432754517,
+  "retained_lo": 0.8340321183204651,
+  "retained_hi": 0.8759083151817322
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 128,
+  "category": "names",
+  "margin": 0.9343905448913574,
+  "retained": 0.7078818678855896,
+  "retained_lo": 0.6865191459655762,
+  "retained_hi": 0.7306789755821228
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 64,
+  "category": "names",
+  "margin": 0.8701450824737549,
+  "retained": 0.6592103838920593,
+  "retained_lo": 0.6339360475540161,
+  "retained_hi": 0.6843710541725159
  },
  {
   "model": "qwen3",
@@ -1661,7 +1935,79 @@
   "dim": 32,
   "category": "names",
   "margin": 0.8913548588752747,
-  "retained": 0.6752786241459027
+  "retained": 0.6752786040306091,
+  "retained_lo": 0.6501181721687317,
+  "retained_hi": 0.6999645829200745
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 1024,
+  "category": "quantifiers",
+  "margin": 0.9339929223060608,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 768,
+  "category": "quantifiers",
+  "margin": 0.9357002973556519,
+  "retained": 1.0018280744552612,
+  "retained_lo": 0.997603178024292,
+  "retained_hi": 1.006072759628296
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 512,
+  "category": "quantifiers",
+  "margin": 0.877243161201477,
+  "retained": 0.9392396211624146,
+  "retained_lo": 0.9320639371871948,
+  "retained_hi": 0.946056067943573
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 384,
+  "category": "quantifiers",
+  "margin": 0.885074257850647,
+  "retained": 0.947624146938324,
+  "retained_lo": 0.937785267829895,
+  "retained_hi": 0.9576693773269653
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 256,
+  "category": "quantifiers",
+  "margin": 0.8467959761619568,
+  "retained": 0.9066406488418579,
+  "retained_lo": 0.8919301629066467,
+  "retained_hi": 0.9224607944488525
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 128,
+  "category": "quantifiers",
+  "margin": 0.7669548988342285,
+  "retained": 0.8211570978164673,
+  "retained_lo": 0.8043911457061768,
+  "retained_hi": 0.8368809819221497
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 64,
+  "category": "quantifiers",
+  "margin": 0.6142710447311401,
+  "retained": 0.6576827764511108,
+  "retained_lo": 0.639665961265564,
+  "retained_hi": 0.6753160357475281
  },
  {
   "model": "qwen3",
@@ -1669,7 +2015,79 @@
   "dim": 32,
   "category": "quantifiers",
   "margin": 0.46655935049057007,
-  "retained": 0.4995319978856145
+  "retained": 0.49953198432922363,
+  "retained_lo": 0.46986839175224304,
+  "retained_hi": 0.5295921564102173
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 1024,
+  "category": "topic",
+  "margin": 2.109140634536743,
+  "retained": 1.0,
+  "retained_lo": 1.0,
+  "retained_hi": 1.0
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 768,
+  "category": "topic",
+  "margin": 1.9936312437057495,
+  "retained": 0.9452338814735413,
+  "retained_lo": 0.9410497546195984,
+  "retained_hi": 0.9495140314102173
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 512,
+  "category": "topic",
+  "margin": 1.9329543113708496,
+  "retained": 0.9164653420448303,
+  "retained_lo": 0.9093706607818604,
+  "retained_hi": 0.9234577417373657
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 384,
+  "category": "topic",
+  "margin": 1.9627671241760254,
+  "retained": 0.9306004047393799,
+  "retained_lo": 0.9221360683441162,
+  "retained_hi": 0.9394627213478088
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 256,
+  "category": "topic",
+  "margin": 1.9415584802627563,
+  "retained": 0.9205448031425476,
+  "retained_lo": 0.9106660485267639,
+  "retained_hi": 0.930643618106842
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 128,
+  "category": "topic",
+  "margin": 1.7989628314971924,
+  "retained": 0.8529363870620728,
+  "retained_lo": 0.8402916789054871,
+  "retained_hi": 0.8647041320800781
+ },
+ {
+  "model": "qwen3",
+  "mrl": true,
+  "dim": 64,
+  "category": "topic",
+  "margin": 1.6941477060317993,
+  "retained": 0.8032407760620117,
+  "retained_lo": 0.7841771245002747,
+  "retained_hi": 0.819526195526123
  },
  {
   "model": "qwen3",
@@ -1677,6 +2095,8 @@
   "dim": 32,
   "category": "topic",
   "margin": 1.667763113975525,
-  "retained": 0.7907311094700125
+  "retained": 0.7907311320304871,
+  "retained_lo": 0.7669743895530701,
+  "retained_hi": 0.8123423457145691
  }
 ]
