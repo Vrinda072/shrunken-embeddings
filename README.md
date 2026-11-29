@@ -41,29 +41,28 @@ python scripts/build_data.py --n 300 --seed 0
 
 Truncation = keep the first *d* numbers and re-normalise. Each model is run once.
 
-## Measurements
+## Notebooks
 
-| Script | Question | Output |
+Run in order from the `notebooks/` folder (each one saves its outputs), or run everything
+at once on Kaggle with `kaggle_full_pipeline.ipynb`.
+
+| Notebook | What it does | Output |
 | --- | --- | --- |
-| `pass_rate.py` | Is the paraphrase closer than the contrast? | `results/pass_rate.json` |
-| `search_test.py` | Searching 600 near-duplicates, does a same-meaning sentence come first? Is a miss a meaning flip? | `results/search.json` |
-| `probe.py` | Is the change still *stored* (logistic probe on held-out frames, 3 splits)? | `results/probe.json` |
-| `figures.py` | How much of the paraphrase-vs-contrast margin survives each size? | `results/margin.json`, `figures/*.pdf` (paper) and `*.png` (README) |
-| `nevir_test.py` | Does it hold on real text? (NevIR test split, 1,383 cases) | `results/nevir.json` |
+| `01_build_test_set` | Generate the 1,800 triples; word-overlap sanity check | `data/items.jsonl` |
+| `02_embed_models` | Embed every sentence once per model | `embeddings/*.npz` (not in git) |
+| `03_similarity_tests` | Pass rate; search among 600 near-duplicates (is a miss a meaning flip?) | `results/pass_rate.json`, `results/search.json` |
+| `04_probe_experiments` | **Exp 1** logistic probe on `[\|u−v\|, u⊙v]` at every size; **Exp 2** one-factor ablations (pair features, regularisation, MLP depth/width, activation, L2) | `results/exp_baseline.csv`, `results/exp_ablations.csv` |
+| `05_error_analysis_and_baselines` | **Exp 3** sub-types (number ratio, negation polarity, quantifier pairs, person vs city); word-overlap and TF-IDF baselines incl. a lexical-control probe | `results/exp3_error_analysis.csv`, `results/baselines.csv` |
+| `06_nevir_real_text` | NevIR pairwise accuracy at every size (1,383 real cases) | `results/nevir.json` |
+| `07_figures_and_tables` | Paper figures (PDF + PNG) and LaTeX tables | `figures/`, `results/tables/` |
+| `kaggle_full_pipeline` | All of the above in one notebook on a Kaggle GPU, all five models | `shrunken_embeddings_outputs.zip` |
 
-## Experiments
+Shared code (test-set generator, truncation, pair features, splits) is in `mrlf/`;
+probe settings and the ablation grid are in `experiments/config.json`.
 
-Protocol: probe settings are compared only by frame-grouped cross-validation (`GroupKFold`,
-up to 5 folds, groups = sentence frames) on training frames. Each of 3 seeds holds out a
-different set of test frames, which are scored once. Configuration: `experiments/config.json`.
-
-| Exp | Script | What it does | Output |
-| --- | --- | --- | --- |
-| 1 | `experiments/probe_cv.py --exp baseline` | Logistic probe on `[\|u−v\|, u⊙v]`, all models and sizes | `results/exp_baseline.csv` |
-| 2 | `experiments/probe_cv.py --exp ablations` | One factor at a time: pair features, regularisation, MLP depth/width, activation, L2 | `results/exp_ablations.csv` |
-| 3 | `experiments/error_analysis.py` | Sub-types: number ratio, negation polarity, quantifier pairs, person vs city | `results/exp3_error_analysis.csv` |
-| – | `experiments/baselines.py` | Word-overlap and TF-IDF on every evaluation, incl. a TF-IDF *lexical control* probe | `results/baselines.csv` |
-| – | `experiments/make_tables.py` | Paper tables (CSV + LaTeX) | `results/tables/` |
+**Probe protocol.** Probe settings are compared only by frame-grouped cross-validation
+(`GroupKFold`, up to 5 folds, groups = sentence frames) on training frames. Each of 3 seeds
+holds out a different set of test frames, which are scored once.
 
 **Lexical control.** A TF-IDF probe scores 100% on *roles* and *quantifiers* (their
 paraphrases have tell-tale wording such as "was … by" or "a number of") and 50% on the other
@@ -91,22 +90,24 @@ numbers, names and topic. Similarity-based tests are unaffected.
 
 ## Reproduce
 
+**Locally**
+
 ```bash
 pip install -r requirements.txt
-python scripts/build_data.py
-python scripts/embed.py
-python scripts/pass_rate.py && python scripts/search_test.py && python scripts/probe.py
 hf download orionweller/NevIR --repo-type dataset --local-dir data/nevir
-python scripts/nevir_test.py
-python scripts/figures.py
-python experiments/probe_cv.py --exp baseline
-python experiments/probe_cv.py --exp ablations
-python experiments/error_analysis.py
-python experiments/baselines.py
-python experiments/make_tables.py
 ```
 
-EmbeddingGemma is gated: accept its licence on Hugging Face and run `hf auth login` first.
+Then run `notebooks/01_…` to `07_…` in order.
+
+**On Kaggle (recommended: free GPU, all five models)**
+
+1. Upload `notebooks/kaggle_full_pipeline.ipynb` as a new Kaggle notebook.
+2. Settings: Accelerator **GPU T4**, Internet **on**.
+3. Add a Hugging Face token as a Kaggle secret named `HF_TOKEN`.
+4. Run all (about 40–60 minutes), then download `shrunken_embeddings_outputs.zip`.
+
+EmbeddingGemma is gated: the token's account must have accepted the Gemma licence on
+Hugging Face.
 
 ## Status
 
