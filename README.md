@@ -51,6 +51,25 @@ Truncation = keep the first *d* numbers and re-normalise. Each model is run once
 | `figures.py` | How much of the paraphrase-vs-contrast margin survives each size? | `results/margin.json`, `figures/*.pdf` (paper) and `*.png` (README) |
 | `nevir_test.py` | Does it hold on real text? (NevIR test split, 1,383 cases) | `results/nevir.json` |
 
+## Experiments
+
+Protocol: probe settings are compared only by frame-grouped cross-validation (`GroupKFold`,
+up to 5 folds, groups = sentence frames) on training frames. Each of 3 seeds holds out a
+different set of test frames, which are scored once. Configuration: `experiments/config.json`.
+
+| Exp | Script | What it does | Output |
+| --- | --- | --- | --- |
+| 1 | `experiments/probe_cv.py --exp baseline` | Logistic probe on `[\|u−v\|, u⊙v]`, all models and sizes | `results/exp_baseline.csv` |
+| 2 | `experiments/probe_cv.py --exp ablations` | One factor at a time: pair features, regularisation, MLP depth/width, activation, L2 | `results/exp_ablations.csv` |
+| 3 | `experiments/error_analysis.py` | Sub-types: number ratio, negation polarity, quantifier pairs, person vs city | `results/exp3_error_analysis.csv` |
+| – | `experiments/baselines.py` | Word-overlap and TF-IDF on every evaluation, incl. a TF-IDF *lexical control* probe | `results/baselines.csv` |
+| – | `experiments/make_tables.py` | Paper tables (CSV + LaTeX) | `results/tables/` |
+
+**Lexical control.** A TF-IDF probe scores 100% on *roles* and *quantifiers* (their
+paraphrases have tell-tale wording such as "was … by" or "a number of") and 50% on the other
+categories. Probe accuracy is therefore only read as evidence of meaning for negation,
+numbers, names and topic. Similarity-based tests are unaffected.
+
 ## First findings
 
 ![Margin retained vs embedding dimension](figures/margin_retained.png)
@@ -60,8 +79,10 @@ Truncation = keep the first *d* numbers and re-normalise. Each model is run once
    keeps 39% for quantifiers and 46% for negation; Qwen3 keeps only 6% for numbers.
 2. **Small-size search errors are often meaning flips**: about half of EmbeddingGemma's new
    negation misses at 32 numbers return the opposite sentence.
-3. **Word order (who did what) is stored but invisible to cosine similarity**: cosine passes
-   only 2–23% of role items at any size, while a probe recovers 66–92%.
+3. **Who-did-what fails at every size.** Cosine prefers the role-swapped sentence over the
+   passive paraphrase in 77–99% of role items, regardless of truncation. (An earlier probe
+   result suggesting the information is "stored but hidden" did not survive the lexical
+   control above.)
 4. **The same holds on real text.** On NevIR, EmbeddingGemma is steady down to 128 numbers
    (21.5% → 19.8%) and then loses about a third (14.3% at 32). All models are below the
    25% random baseline even at full size.
@@ -78,6 +99,11 @@ python scripts/pass_rate.py && python scripts/search_test.py && python scripts/p
 hf download orionweller/NevIR --repo-type dataset --local-dir data/nevir
 python scripts/nevir_test.py
 python scripts/figures.py
+python experiments/probe_cv.py --exp baseline
+python experiments/probe_cv.py --exp ablations
+python experiments/error_analysis.py
+python experiments/baselines.py
+python experiments/make_tables.py
 ```
 
 EmbeddingGemma is gated: accept its licence on Hugging Face and run `hf auth login` first.
@@ -88,4 +114,6 @@ EmbeddingGemma is gated: accept its licence on Hugging Face and run `hf auth log
 - [x] Day 2: embeddings at every size, 5 models
 - [x] Day 3: pass rate, search, probe, margin analysis
 - [x] Day 4: real-text check (NevIR; 3 of 5 models so far, disk space), figures
-- [ ] Day 5: paper
+- [x] Experiments: frame-grouped CV, ablations, error analysis, baselines, tables
+- [ ] NevIR for mxbai and Qwen3
+- [ ] Paper
