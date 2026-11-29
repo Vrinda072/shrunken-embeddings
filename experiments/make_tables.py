@@ -102,7 +102,7 @@ def t3_ablation():
             g[key][f"test_{size}"].append(float(r["test_acc"]))
     rows = []
     for (factor, value), v in g.items():
-        rows.append([factor if factor != "baseline" else "baseline (logreg, $|u-v|,u\\odot v$, C=1)",
+        rows.append([factor if factor != "baseline" else "baseline (logreg)",
                      value.replace('"', "") if value != "-" else "",
                      *[f"{100 * np.mean(v[k]):.1f}" for k in ("val_full", "test_full", "val_32", "test_32")]])
     write("t3_ablation", ["Factor", "Value", "Val (full)", "Test (full)", "Val (32)", "Test (32)"], rows, "llrrrr",
