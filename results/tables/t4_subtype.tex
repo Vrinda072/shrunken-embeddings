@@ -1,0 +1,47 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lllrrrr}
+\toprule
+Model & Category & Sub-type & n & Margin (full) & Margin (32) & Pass@32 \\
+\midrule
+EmbeddingGemma & numbers & close (<1.5x) & 41 & +1.73 & +1.02 & 98 \\
+ & numbers & medium (1.5-3x) & 122 & +1.90 & +1.14 & 100 \\
+ & numbers & far (>3x) & 137 & +2.05 & +1.25 & 100 \\
+ & negation & anchor negated & 158 & +1.00 & +0.39 & 94 \\
+ & negation & anchor positive & 142 & +1.33 & +0.53 & 99 \\
+ & quantifiers & some$\to$all & 26 & +1.42 & +0.71 & 100 \\
+ & quantifiers & some$\to$most & 26 & +0.52 & +0.26 & 100 \\
+ & quantifiers & all$\to$some & 28 & +1.41 & +0.63 & 100 \\
+ & quantifiers & some$\to$none & 22 & +2.61 & +1.43 & 100 \\
+ & quantifiers & most$\to$some & 27 & +0.61 & +0.26 & 100 \\
+ & quantifiers & most$\to$none & 23 & +2.76 & +1.71 & 100 \\
+ & quantifiers & all$\to$none & 23 & +2.34 & +1.15 & 100 \\
+ & quantifiers & most$\to$all & 28 & +0.97 & +0.60 & 100 \\
+ & quantifiers & none$\to$all & 25 & +2.04 & +1.00 & 100 \\
+ & quantifiers & none$\to$most & 25 & +2.42 & +1.54 & 100 \\
+ & quantifiers & none$\to$some & 24 & +2.33 & +1.24 & 100 \\
+ & quantifiers & all$\to$most & 23 & +0.87 & +0.50 & 100 \\
+\midrule
+Qwen3-Emb-0.6B & numbers & close (<1.5x) & 41 & +0.14 & -0.05 & 37 \\
+ & numbers & medium (1.5-3x) & 122 & +0.33 & +0.01 & 41 \\
+ & numbers & far (>3x) & 137 & +0.41 & +0.05 & 47 \\
+ & negation & anchor negated & 158 & +0.84 & +0.49 & 99 \\
+ & negation & anchor positive & 142 & +0.88 & +0.50 & 100 \\
+ & quantifiers & some$\to$all & 26 & +0.67 & +0.10 & 77 \\
+ & quantifiers & some$\to$most & 26 & +0.39 & +0.05 & 77 \\
+ & quantifiers & all$\to$some & 28 & +0.61 & +0.10 & 86 \\
+ & quantifiers & some$\to$none & 22 & +1.57 & +0.73 & 100 \\
+ & quantifiers & most$\to$some & 27 & +0.50 & +0.12 & 96 \\
+ & quantifiers & most$\to$none & 23 & +1.65 & +1.06 & 100 \\
+ & quantifiers & all$\to$none & 23 & +1.17 & +0.77 & 100 \\
+ & quantifiers & most$\to$all & 28 & +0.36 & +0.17 & 93 \\
+ & quantifiers & none$\to$all & 25 & +1.34 & +0.85 & 100 \\
+ & quantifiers & none$\to$most & 25 & +1.53 & +0.99 & 100 \\
+ & quantifiers & none$\to$some & 24 & +1.53 & +0.78 & 100 \\
+ & quantifiers & all$\to$most & 23 & +0.17 & +0.10 & 83 \\
+\bottomrule
+\end{tabular}
+\caption{Sub-type breakdown: normalised margin at full size and at 32 dimensions, and pass rate at 32.}
+\label{tab:t4_subtype}
+\end{table}
