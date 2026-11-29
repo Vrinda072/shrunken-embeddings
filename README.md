@@ -25,9 +25,7 @@ Sentence frames are split into train/test groups, so probes are scored on senten
 they never saw. A word-overlap baseline passes 0% of items in most categories (16–26% for
 topic and negation), so the test needs meaning, not shared words.
 
-```bash
-python scripts/build_data.py --n 300 --seed 0
-```
+Built by `notebooks/01_build_test_set.ipynb` (300 items per category, seed 0).
 
 ## Models
 
