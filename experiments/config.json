@@ -1,0 +1,22 @@
+{
+  "dims_eval": [1024, 768, 256, 128, 64, 32],
+  "cv_folds": 5,
+  "seeds": [0, 1, 2],
+  "baseline_probe": {
+    "classifier": "logreg",
+    "features": "absdiff_prod",
+    "C": 1.0,
+    "hidden": [],
+    "activation": "relu",
+    "alpha": 0.0001
+  },
+  "ablations": {
+    "features": ["absdiff", "prod", "concat", "cosine"],
+    "C": [0.01, 0.1, 10.0],
+    "classifier": ["mlp"],
+    "hidden": [[64], [256], [256, 256], [256, 256, 256]],
+    "activation": ["tanh", "logistic"],
+    "alpha": [0.01, 1.0]
+  },
+  "ablation_dims": [1024, 768, 128, 32]
+}
