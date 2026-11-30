@@ -1,0 +1,91 @@
+model,test,dim,contrast,delta_pp,ci_lo,ci_hi,excludes_zero
+arctic,"original style (P=words, C=anchor wording)",128,prefix - full,0.0,0.0,0.0,False
+arctic,"original style (P=words, C=anchor wording)",128,prefix - random_proj,0.0,0.0,0.0,False
+arctic,"original style (P=words, C=anchor wording)",64,prefix - full,0.0,0.0,0.0,False
+arctic,"original style (P=words, C=anchor wording)",64,prefix - random_proj,0.0,0.0,0.0,False
+arctic,"original style (P=words, C=anchor wording)",32,prefix - full,0.0,0.0,0.0,False
+arctic,"original style (P=words, C=anchor wording)",32,prefix - random_proj,0.0,0.0,0.0,False
+arctic,both in words,128,prefix - full,0.8928571428571428,-4.166666666666666,6.25,False
+arctic,both in words,128,prefix - random_proj,2.1428571428571432,-0.6666666666666666,5.669728708791209,False
+arctic,both in words,64,prefix - full,2.6785714285714284,-5.769230769230769,11.538461538461538,False
+arctic,both in words,64,prefix - random_proj,5.803571428571429,0.249330357142857,11.731249999999998,True
+arctic,both in words,32,prefix - full,7.142857142857142,1.7857142857142856,12.5,True
+arctic,both in words,32,prefix - random_proj,10.3125,6.041294642857143,15.223214285714286,True
+arctic,"both restructured, digits",128,prefix - full,-0.8928571428571428,-5.357142857142857,2.5,False
+arctic,"both restructured, digits",128,prefix - random_proj,5.446428571428572,0.14397321428571452,9.910863095238096,True
+arctic,"both restructured, digits",64,prefix - full,-12.5,-20.192307692307693,-5.833333333333333,True
+arctic,"both restructured, digits",64,prefix - random_proj,-1.6517857142857144,-8.75,5.336538461538461,False
+arctic,"both restructured, digits",32,prefix - full,-16.071428571428573,-21.153846153846153,-10.83035714285716,True
+arctic,"both restructured, digits",32,prefix - random_proj,-0.13392857142857234,-4.330431547619049,3.875,False
+embeddinggemma,"original style (P=words, C=anchor wording)",128,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,"original style (P=words, C=anchor wording)",128,prefix - random_proj,0.0,0.0,0.0,False
+embeddinggemma,"original style (P=words, C=anchor wording)",64,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,"original style (P=words, C=anchor wording)",64,prefix - random_proj,0.0,0.0,0.0,False
+embeddinggemma,"original style (P=words, C=anchor wording)",32,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,"original style (P=words, C=anchor wording)",32,prefix - random_proj,0.4464285714285715,0.0,1.2946428571428572,False
+embeddinggemma,both in words,128,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,both in words,128,prefix - random_proj,0.0,0.0,0.0,False
+embeddinggemma,both in words,64,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,both in words,64,prefix - random_proj,0.0,0.0,0.0,False
+embeddinggemma,both in words,32,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,both in words,32,prefix - random_proj,0.044642857142857185,0.0,0.13392857142857154,False
+embeddinggemma,"both restructured, digits",128,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,"both restructured, digits",128,prefix - random_proj,0.0,0.0,0.0,False
+embeddinggemma,"both restructured, digits",64,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,"both restructured, digits",64,prefix - random_proj,0.0,0.0,0.0,False
+embeddinggemma,"both restructured, digits",32,prefix - full,0.0,0.0,0.0,False
+embeddinggemma,"both restructured, digits",32,prefix - random_proj,0.0,0.0,0.0,False
+minilm,"original style (P=words, C=anchor wording)",128,prefix - full,5.357142857142857,1.7857142857142856,9.166666666666666,True
+minilm,"original style (P=words, C=anchor wording)",128,prefix - random_proj,6.42857142857143,2.5000000000000004,10.837053571428552,True
+minilm,"original style (P=words, C=anchor wording)",64,prefix - full,8.928571428571429,4.464285714285714,13.461538461538462,True
+minilm,"original style (P=words, C=anchor wording)",64,prefix - random_proj,8.705357142857142,3.290848214285714,14.374999999999998,True
+minilm,"original style (P=words, C=anchor wording)",32,prefix - full,14.285714285714285,8.035714285714286,20.535714285714285,True
+minilm,"original style (P=words, C=anchor wording)",32,prefix - random_proj,14.553571428571427,8.165624999999999,20.447544642857135,True
+minilm,both in words,128,prefix - full,-2.6785714285714284,-8.035714285714286,1.7857142857142856,False
+minilm,both in words,128,prefix - random_proj,-1.428571428571428,-4.708333333333334,1.8750000000000007,False
+minilm,both in words,64,prefix - full,-3.571428571428571,-8.333333333333332,0.8333333333333334,False
+minilm,both in words,64,prefix - random_proj,0.17857142857142932,-3.3337053571428568,3.5937500000000004,False
+minilm,both in words,32,prefix - full,-12.5,-19.642857142857142,-6.25,True
+minilm,both in words,32,prefix - random_proj,-2.1875,-9.598643543956044,4.001041666666662,False
+minilm,"both restructured, digits",128,prefix - full,0.8928571428571428,0.0,2.8846153846153846,False
+minilm,"both restructured, digits",128,prefix - random_proj,1.0267857142857142,0.0,3.3173076923076925,False
+minilm,"both restructured, digits",64,prefix - full,0.8928571428571428,0.0,2.8846153846153846,False
+minilm,"both restructured, digits",64,prefix - random_proj,1.7410714285714286,0.1666666666666667,4.664062499999997,True
+minilm,"both restructured, digits",32,prefix - full,-0.8928571428571428,-2.6785714285714284,0.0,False
+minilm,"both restructured, digits",32,prefix - random_proj,1.5625000000000004,-1.0271577380952377,3.9065104166666655,False
+mxbai,"original style (P=words, C=anchor wording)",128,prefix - full,-0.8928571428571428,-9.615384615384617,8.043154761904722,False
+mxbai,"original style (P=words, C=anchor wording)",128,prefix - random_proj,-1.2053571428571426,-7.455357142857142,5.669728708791209,False
+mxbai,"original style (P=words, C=anchor wording)",64,prefix - full,0.0,-6.666666666666667,9.166666666666666,False
+mxbai,"original style (P=words, C=anchor wording)",64,prefix - random_proj,0.35714285714285715,-5.624999999999999,7.678571428571428,False
+mxbai,"original style (P=words, C=anchor wording)",32,prefix - full,3.571428571428571,-7.5,15.630208333333304,False
+mxbai,"original style (P=words, C=anchor wording)",32,prefix - random_proj,3.035714285714285,-5.719345238095238,11.490384615384615,False
+mxbai,both in words,128,prefix - full,-2.6785714285714284,-5.357142857142857,0.0,False
+mxbai,both in words,128,prefix - random_proj,-1.8749999999999996,-5.36484375,1.5625000000000004,False
+mxbai,both in words,64,prefix - full,-7.142857142857142,-10.833333333333334,-3.571428571428571,True
+mxbai,both in words,64,prefix - random_proj,-3.8392857142857153,-7.411830357142857,-0.4807692307692308,True
+mxbai,both in words,32,prefix - full,-8.035714285714286,-13.392857142857142,-2.8846153846153846,True
+mxbai,both in words,32,prefix - random_proj,-1.696428571428571,-7.723883928571428,4.416741071428572,False
+mxbai,"both restructured, digits",128,prefix - full,0.0,0.0,0.0,False
+mxbai,"both restructured, digits",128,prefix - random_proj,0.0,0.0,0.0,False
+mxbai,"both restructured, digits",64,prefix - full,0.0,0.0,0.0,False
+mxbai,"both restructured, digits",64,prefix - random_proj,0.08928571428571426,0.0,0.2884615384615384,False
+mxbai,"both restructured, digits",32,prefix - full,0.0,0.0,0.0,False
+mxbai,"both restructured, digits",32,prefix - random_proj,0.044642857142857185,0.0,0.14423076923076936,False
+qwen3,"original style (P=words, C=anchor wording)",128,prefix - full,-6.25,-16.964285714285715,1.6696428571428408,False
+qwen3,"original style (P=words, C=anchor wording)",128,prefix - random_proj,-5.848214285714286,-15.313616071428571,1.1258928571428521,False
+qwen3,"original style (P=words, C=anchor wording)",64,prefix - full,-8.035714285714286,-18.269230769230766,0.0,False
+qwen3,"original style (P=words, C=anchor wording)",64,prefix - random_proj,-6.607142857142858,-13.796651785714284,-0.37499999999999983,True
+qwen3,"original style (P=words, C=anchor wording)",32,prefix - full,-8.035714285714286,-20.535714285714285,1.7857142857142856,False
+qwen3,"original style (P=words, C=anchor wording)",32,prefix - random_proj,-5.312499999999999,-15.242187500000002,3.4611607142856995,False
+qwen3,both in words,128,prefix - full,-2.6785714285714284,-6.666666666666667,0.0,False
+qwen3,both in words,128,prefix - random_proj,-2.6339285714285716,-6.166666666666667,0.0,False
+qwen3,both in words,64,prefix - full,-3.571428571428571,-7.5,0.0,False
+qwen3,both in words,64,prefix - random_proj,-2.1875,-6.010044642857144,0.5833333333333335,False
+qwen3,both in words,32,prefix - full,-6.25,-11.666666666666666,-0.8928571428571428,True
+qwen3,both in words,32,prefix - random_proj,-1.6517857142857135,-6.458806818181818,2.0833333333333335,False
+qwen3,"both restructured, digits",128,prefix - full,0.0,0.0,0.0,False
+qwen3,"both restructured, digits",128,prefix - random_proj,0.35714285714285726,0.0,1.0714285714285718,False
+qwen3,"both restructured, digits",64,prefix - full,-1.7857142857142856,-4.166666666666666,0.0,False
+qwen3,"both restructured, digits",64,prefix - random_proj,-0.7589285714285713,-2.5894574175824174,0.48076923076923095,False
+qwen3,"both restructured, digits",32,prefix - full,-4.464285714285714,-9.166666666666666,0.0,False
+qwen3,"both restructured, digits",32,prefix - random_proj,-1.2946428571428565,-4.750669642857143,1.6666666666666674,False

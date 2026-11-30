@@ -1,0 +1,151 @@
+model,test,dim,method,pass,pass_close,pass_medium,pass_far
+arctic,"original style (P=words, C=anchor wording)",full,prefix,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",128,prefix,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",128,random_coords,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",128,random_proj,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",64,prefix,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",64,random_coords,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",64,random_proj,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",32,prefix,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",32,random_coords,0.0,0.0,0.0,0.0
+arctic,"original style (P=words, C=anchor wording)",32,random_proj,0.0,0.0,0.0,0.0
+arctic,both in words,full,prefix,65.17857142857143,64.44444444444444,64.70588235294117,66.66666666666666
+arctic,both in words,128,prefix,66.07142857142857,60.0,70.58823529411765,69.6969696969697
+arctic,both in words,128,random_coords,64.55357142857142,62.77777777777778,68.52941176470587,62.878787878787875
+arctic,both in words,128,random_proj,63.92857142857142,61.77777777777778,67.79411764705883,62.878787878787875
+arctic,both in words,64,prefix,67.85714285714286,64.44444444444444,70.58823529411765,69.6969696969697
+arctic,both in words,64,random_coords,62.41071428571428,61.33333333333333,66.76470588235294,59.39393939393941
+arctic,both in words,64,random_proj,62.05357142857143,61.88888888888891,64.70588235294117,59.54545454545455
+arctic,both in words,32,prefix,72.32142857142857,62.22222222222222,76.47058823529412,81.81818181818183
+arctic,both in words,32,random_coords,59.82142857142857,60.333333333333336,60.441176470588246,58.484848484848484
+arctic,both in words,32,random_proj,62.00892857142858,60.11111111111111,64.55882352941175,61.96969696969696
+arctic,"both restructured, digits",full,prefix,83.92857142857143,75.55555555555556,94.11764705882352,84.84848484848484
+arctic,"both restructured, digits",128,prefix,83.03571428571429,75.55555555555556,91.17647058823529,84.84848484848484
+arctic,"both restructured, digits",128,random_coords,79.01785714285714,74.22222222222223,84.70588235294117,79.6969696969697
+arctic,"both restructured, digits",128,random_proj,77.58928571428572,70.66666666666666,82.79411764705881,81.66666666666666
+arctic,"both restructured, digits",64,prefix,71.42857142857143,60.0,82.35294117647058,75.75757575757575
+arctic,"both restructured, digits",64,random_coords,72.90178571428572,66.88888888888889,76.76470588235294,77.12121212121212
+arctic,"both restructured, digits",64,random_proj,73.08035714285714,68.44444444444444,77.35294117647058,75.0
+arctic,"both restructured, digits",32,prefix,67.85714285714286,62.22222222222222,70.58823529411765,72.72727272727273
+arctic,"both restructured, digits",32,random_coords,69.68750000000001,67.0,71.47058823529412,71.51515151515152
+arctic,"both restructured, digits",32,random_proj,67.99107142857143,64.33333333333333,70.58823529411767,70.3030303030303
+embeddinggemma,"original style (P=words, C=anchor wording)",full,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",128,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",128,random_coords,100.0,100.0,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",128,random_proj,100.0,100.0,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",64,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",64,random_coords,99.91071428571429,99.77777777777779,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",64,random_proj,100.0,100.0,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",32,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"original style (P=words, C=anchor wording)",32,random_coords,99.46428571428572,98.77777777777777,100.0,99.84848484848486
+embeddinggemma,"original style (P=words, C=anchor wording)",32,random_proj,99.55357142857143,99.0,100.0,99.84848484848486
+embeddinggemma,both in words,full,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,128,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,128,random_coords,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,128,random_proj,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,64,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,64,random_coords,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,64,random_proj,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,32,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,both in words,32,random_coords,99.95535714285715,99.8888888888889,100.0,100.0
+embeddinggemma,both in words,32,random_proj,99.95535714285715,99.8888888888889,100.0,100.0
+embeddinggemma,"both restructured, digits",full,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",128,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",128,random_coords,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",128,random_proj,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",64,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",64,random_coords,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",64,random_proj,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",32,prefix,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",32,random_coords,100.0,100.0,100.0,100.0
+embeddinggemma,"both restructured, digits",32,random_proj,100.0,100.0,100.0,100.0
+minilm,"original style (P=words, C=anchor wording)",full,prefix,26.785714285714285,8.88888888888889,32.35294117647059,45.45454545454545
+minilm,"original style (P=words, C=anchor wording)",128,prefix,32.142857142857146,17.77777777777778,29.411764705882355,54.54545454545454
+minilm,"original style (P=words, C=anchor wording)",128,random_coords,26.875,12.777777777777777,29.117647058823525,43.78787878787879
+minilm,"original style (P=words, C=anchor wording)",128,random_proj,25.71428571428571,11.555555555555554,27.205882352941174,43.484848484848484
+minilm,"original style (P=words, C=anchor wording)",64,prefix,35.714285714285715,15.555555555555555,44.11764705882353,54.54545454545454
+minilm,"original style (P=words, C=anchor wording)",64,random_coords,27.544642857142854,12.333333333333332,28.676470588235293,47.121212121212125
+minilm,"original style (P=words, C=anchor wording)",64,random_proj,27.00892857142857,13.777777777777775,27.058823529411768,45.0
+minilm,"original style (P=words, C=anchor wording)",32,prefix,41.07142857142857,20.0,44.11764705882353,66.66666666666666
+minilm,"original style (P=words, C=anchor wording)",32,random_coords,28.705357142857142,14.555555555555555,29.55882352941176,47.12121212121212
+minilm,"original style (P=words, C=anchor wording)",32,random_proj,26.517857142857142,12.666666666666668,27.058823529411764,44.848484848484844
+minilm,both in words,full,prefix,91.96428571428571,86.66666666666667,97.05882352941177,93.93939393939394
+minilm,both in words,128,prefix,89.28571428571429,80.0,94.11764705882352,96.96969696969697
+minilm,both in words,128,random_coords,90.625,83.8888888888889,94.70588235294119,95.60606060606061
+minilm,both in words,128,random_proj,90.71428571428571,83.77777777777779,95.14705882352939,95.60606060606061
+minilm,both in words,64,prefix,88.39285714285714,82.22222222222221,91.17647058823529,93.93939393939394
+minilm,both in words,64,random_coords,88.79464285714285,81.55555555555559,92.3529411764706,95.0
+minilm,both in words,64,random_proj,88.21428571428571,81.22222222222221,90.44117647058825,95.45454545454545
+minilm,both in words,32,prefix,79.46428571428571,73.33333333333333,79.41176470588235,87.87878787878788
+minilm,both in words,32,random_coords,84.19642857142857,75.55555555555556,86.61764705882354,93.4848484848485
+minilm,both in words,32,random_proj,81.65178571428572,71.44444444444444,86.76470588235294,90.30303030303031
+minilm,"both restructured, digits",full,prefix,99.10714285714286,97.77777777777777,100.0,100.0
+minilm,"both restructured, digits",128,prefix,100.0,100.0,100.0,100.0
+minilm,"both restructured, digits",128,random_coords,99.15178571428572,97.88888888888889,100.0,100.0
+minilm,"both restructured, digits",128,random_proj,98.97321428571428,97.55555555555557,99.8529411764706,100.0
+minilm,"both restructured, digits",64,prefix,100.0,100.0,100.0,100.0
+minilm,"both restructured, digits",64,random_coords,98.48214285714286,96.33333333333334,99.8529411764706,100.0
+minilm,"both restructured, digits",64,random_proj,98.25892857142858,96.11111111111111,99.41176470588235,100.0
+minilm,"both restructured, digits",32,prefix,98.21428571428571,95.55555555555556,100.0,100.0
+minilm,"both restructured, digits",32,random_coords,97.27678571428572,94.77777777777777,98.38235294117648,99.54545454545455
+minilm,"both restructured, digits",32,random_proj,96.65178571428571,93.77777777777777,97.64705882352942,99.54545454545455
+mxbai,"original style (P=words, C=anchor wording)",full,prefix,65.17857142857143,51.11111111111111,73.52941176470588,75.75757575757575
+mxbai,"original style (P=words, C=anchor wording)",128,prefix,64.28571428571429,44.44444444444444,70.58823529411765,84.84848484848484
+mxbai,"original style (P=words, C=anchor wording)",128,random_coords,65.625,49.77777777777778,71.91176470588235,80.75757575757575
+mxbai,"original style (P=words, C=anchor wording)",128,random_proj,65.49107142857142,49.22222222222223,71.91176470588236,81.06060606060606
+mxbai,"original style (P=words, C=anchor wording)",64,prefix,65.17857142857143,44.44444444444444,79.41176470588235,78.78787878787878
+mxbai,"original style (P=words, C=anchor wording)",64,random_coords,66.60714285714285,49.33333333333332,73.97058823529412,82.57575757575758
+mxbai,"original style (P=words, C=anchor wording)",64,random_proj,64.82142857142857,48.66666666666667,72.05882352941177,79.39393939393939
+mxbai,"original style (P=words, C=anchor wording)",32,prefix,68.75,48.888888888888886,79.41176470588235,84.84848484848484
+mxbai,"original style (P=words, C=anchor wording)",32,random_coords,64.77678571428571,48.44444444444443,71.76470588235294,79.84848484848486
+mxbai,"original style (P=words, C=anchor wording)",32,random_proj,65.71428571428571,49.00000000000001,72.94117647058825,81.06060606060606
+mxbai,both in words,full,prefix,94.64285714285714,88.88888888888889,100.0,96.96969696969697
+mxbai,both in words,128,prefix,91.96428571428571,86.66666666666667,94.11764705882352,96.96969696969697
+mxbai,both in words,128,random_coords,93.97321428571429,89.22222222222224,96.4705882352941,97.87878787878786
+mxbai,both in words,128,random_proj,93.83928571428571,88.99999999999999,96.0294117647059,98.18181818181819
+mxbai,both in words,64,prefix,87.5,84.44444444444444,85.29411764705883,93.93939393939394
+mxbai,both in words,64,random_coords,90.98214285714286,84.55555555555556,93.82352941176471,96.8181818181818
+mxbai,both in words,64,random_proj,91.33928571428571,85.11111111111111,94.41176470588236,96.66666666666669
+mxbai,both in words,32,prefix,86.60714285714286,77.77777777777779,91.17647058823529,93.93939393939394
+mxbai,both in words,32,random_coords,88.39285714285714,82.33333333333333,90.58823529411765,94.39393939393939
+mxbai,both in words,32,random_proj,88.30357142857143,82.77777777777777,90.58823529411765,93.4848484848485
+mxbai,"both restructured, digits",full,prefix,100.0,100.0,100.0,100.0
+mxbai,"both restructured, digits",128,prefix,100.0,100.0,100.0,100.0
+mxbai,"both restructured, digits",128,random_coords,100.0,100.0,100.0,100.0
+mxbai,"both restructured, digits",128,random_proj,100.0,100.0,100.0,100.0
+mxbai,"both restructured, digits",64,prefix,100.0,100.0,100.0,100.0
+mxbai,"both restructured, digits",64,random_coords,100.0,100.0,100.0,100.0
+mxbai,"both restructured, digits",64,random_proj,99.91071428571429,99.77777777777777,100.0,100.0
+mxbai,"both restructured, digits",32,prefix,100.0,100.0,100.0,100.0
+mxbai,"both restructured, digits",32,random_coords,99.59821428571428,99.0,100.0,100.0
+mxbai,"both restructured, digits",32,random_proj,99.95535714285715,99.8888888888889,100.0,100.0
+qwen3,"original style (P=words, C=anchor wording)",full,prefix,50.0,35.55555555555556,55.88235294117647,63.63636363636363
+qwen3,"original style (P=words, C=anchor wording)",128,prefix,43.75,31.11111111111111,50.0,54.54545454545454
+qwen3,"original style (P=words, C=anchor wording)",128,random_coords,47.99107142857143,33.77777777777778,53.088235294117645,62.121212121212125
+qwen3,"original style (P=words, C=anchor wording)",128,random_proj,49.598214285714285,37.44444444444445,53.8235294117647,61.81818181818181
+qwen3,"original style (P=words, C=anchor wording)",64,prefix,41.964285714285715,26.666666666666668,50.0,54.54545454545454
+qwen3,"original style (P=words, C=anchor wording)",64,random_coords,49.15178571428571,36.88888888888889,53.52941176470589,61.36363636363637
+qwen3,"original style (P=words, C=anchor wording)",64,random_proj,48.57142857142857,36.00000000000001,53.23529411764706,60.909090909090914
+qwen3,"original style (P=words, C=anchor wording)",32,prefix,41.964285714285715,31.11111111111111,44.11764705882353,54.54545454545454
+qwen3,"original style (P=words, C=anchor wording)",32,random_coords,49.017857142857146,36.333333333333336,54.41176470588235,60.75757575757576
+qwen3,"original style (P=words, C=anchor wording)",32,random_proj,47.276785714285715,34.44444444444444,52.49999999999999,59.39393939393939
+qwen3,both in words,full,prefix,98.21428571428571,95.55555555555556,100.0,100.0
+qwen3,both in words,128,prefix,95.53571428571429,88.88888888888889,100.0,100.0
+qwen3,both in words,128,random_coords,97.76785714285714,95.0,100.0,99.24242424242425
+qwen3,both in words,128,random_proj,98.16964285714285,95.88888888888889,100.0,99.39393939393939
+qwen3,both in words,64,prefix,94.64285714285714,88.88888888888889,97.05882352941177,100.0
+qwen3,both in words,64,random_coords,97.14285714285714,94.44444444444444,99.41176470588235,98.48484848484848
+qwen3,both in words,64,random_proj,96.83035714285715,93.77777777777779,98.6764705882353,99.0909090909091
+qwen3,both in words,32,prefix,91.96428571428571,88.88888888888889,91.17647058823529,96.96969696969697
+qwen3,both in words,32,random_coords,94.59821428571428,92.11111111111111,96.4705882352941,96.06060606060606
+qwen3,both in words,32,random_proj,93.61607142857142,90.33333333333333,95.44117647058825,96.21212121212122
+qwen3,"both restructured, digits",full,prefix,100.0,100.0,100.0,100.0
+qwen3,"both restructured, digits",128,prefix,100.0,100.0,100.0,100.0
+qwen3,"both restructured, digits",128,random_coords,99.64285714285714,99.33333333333334,99.70588235294117,100.0
+qwen3,"both restructured, digits",128,random_proj,99.64285714285714,99.33333333333334,99.70588235294117,100.0
+qwen3,"both restructured, digits",64,prefix,98.21428571428571,97.77777777777777,97.05882352941177,100.0
+qwen3,"both restructured, digits",64,random_coords,98.83928571428571,98.55555555555557,98.67647058823529,99.39393939393939
+qwen3,"both restructured, digits",64,random_proj,98.97321428571428,98.44444444444446,99.11764705882354,99.54545454545455
+qwen3,"both restructured, digits",32,prefix,95.53571428571429,91.11111111111111,97.05882352941177,100.0
+qwen3,"both restructured, digits",32,random_coords,97.09821428571429,96.11111111111109,97.05882352941177,98.48484848484848
+qwen3,"both restructured, digits",32,random_proj,96.83035714285714,95.00000000000001,97.64705882352942,98.48484848484848
