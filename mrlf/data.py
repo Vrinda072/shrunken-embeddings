@@ -95,8 +95,8 @@ def _negation(r: random.Random):
     k = r.choice(sorted(frames))
     pos, neg, ppos, pneg = frames[k]
     if r.random() < 0.5:  # balance which polarity is the anchor
-        return k, pos, neg, ppos, {"anchor_negated": False}
-    return k, neg, pos, pneg, {"anchor_negated": True}
+        return k, pos, neg, ppos, {"anchor_negated": False, "contrast_styled": pneg}
+    return k, neg, pos, pneg, {"anchor_negated": True, "contrast_styled": ppos}
 
 
 def _numbers(r: random.Random):
@@ -105,27 +105,31 @@ def _numbers(r: random.Random):
     b = r.choice([x for x in pool if x != a])
     n = r.choice(NAMES)
     w = NUMBER_WORDS
-    frames = {
-        "dose": (f"Take {a} tablets every day.", f"Take {b} tablets every day.",
-                 f"The daily dose is {w[a]} tablets."),
-        "rent": (f"The rent is {a * 100} dollars a month.", f"The rent is {b * 100} dollars a month.",
-                 f"Monthly rent costs {a * 100} dollars."),
-        "weight": (f"The package weighs {a} kilograms.", f"The package weighs {b} kilograms.",
-                   f"The parcel has a weight of {w[a]} kilos."),
-        "experience": (f"{n} has {a} years of experience.", f"{n} has {b} years of experience.",
-                       f"{n} has worked in the field for {w[a]} years."),
-        "platform": (f"The train leaves from platform {a}.", f"The train leaves from platform {b}.",
-                     f"Platform {w[a]} is where the train departs from."),
-        "recipe": (f"The recipe needs {a} cups of flour.", f"The recipe needs {b} cups of flour.",
-                   f"You need {w[a]} cups of flour for this recipe."),
-        "distance": (f"The store is {a} kilometres away.", f"The store is {b} kilometres away.",
-                     f"It is {w[a]} km to the store."),
-        "people": (f"There were {a} people at the meeting.", f"There were {b} people at the meeting.",
-                   f"The meeting was attended by {w[a]} people."),
-    }
+
+    def frames_for(a, b):
+        return {
+            "dose": (f"Take {a} tablets every day.", f"Take {b} tablets every day.",
+                     f"The daily dose is {w[a]} tablets."),
+            "rent": (f"The rent is {a * 100} dollars a month.", f"The rent is {b * 100} dollars a month.",
+                     f"Monthly rent costs {a * 100} dollars."),
+            "weight": (f"The package weighs {a} kilograms.", f"The package weighs {b} kilograms.",
+                       f"The parcel has a weight of {w[a]} kilos."),
+            "experience": (f"{n} has {a} years of experience.", f"{n} has {b} years of experience.",
+                           f"{n} has worked in the field for {w[a]} years."),
+            "platform": (f"The train leaves from platform {a}.", f"The train leaves from platform {b}.",
+                         f"Platform {w[a]} is where the train departs from."),
+            "recipe": (f"The recipe needs {a} cups of flour.", f"The recipe needs {b} cups of flour.",
+                       f"You need {w[a]} cups of flour for this recipe."),
+            "distance": (f"The store is {a} kilometres away.", f"The store is {b} kilometres away.",
+                         f"It is {w[a]} km to the store."),
+            "people": (f"There were {a} people at the meeting.", f"There were {b} people at the meeting.",
+                       f"The meeting was attended by {w[a]} people."),
+        }
+    frames = frames_for(a, b)
     k = r.choice(sorted(frames))
     an, co, pa = frames[k]
-    return k, an, co, pa, {"a": a, "b": b, "ratio": max(a, b) / min(a, b)}
+    styled = frames_for(b, a)[k][2]  # paraphrase wording, contrast's number
+    return k, an, co, pa, {"a": a, "b": b, "ratio": max(a, b) / min(a, b), "contrast_styled": styled}
 
 
 def _roles(r: random.Random):
@@ -133,20 +137,24 @@ def _roles(r: random.Random):
     x, y = r.sample(pool, 2)
     v, pp = r.choice(VERBS)
     cap = lambda s: s[0].upper() + s[1:]  # noqa: E731
-    frames = {
-        "plain": (f"{cap(x)} {v} {y}.", f"{cap(y)} {v} {x}.", f"{cap(y)} was {pp} by {x}."),
-        "time": (f"{cap(x)} {v} {y} last week.", f"{cap(y)} {v} {x} last week.",
-                 f"Last week, {y} was {pp} by {x}."),
-        "report": (f"According to the report, {x} {v} {y}.", f"According to the report, {y} {v} {x}.",
-                   f"The report says {y} was {pp} by {x}."),
-        "cleft": (f"{cap(x)} is the one who {v} {y}.", f"{cap(y)} is the one who {v} {x}.",
-                  f"{cap(y)} got {pp} by {x}."),
-        "event": (f"At the event yesterday, {x} {v} {y}.", f"At the event yesterday, {y} {v} {x}.",
-                  f"{cap(y)} was {pp} by {x} at yesterday's event."),
-    }
+
+    def frames_for(x, y):
+        return {
+            "plain": (f"{cap(x)} {v} {y}.", f"{cap(y)} {v} {x}.", f"{cap(y)} was {pp} by {x}."),
+            "time": (f"{cap(x)} {v} {y} last week.", f"{cap(y)} {v} {x} last week.",
+                     f"Last week, {y} was {pp} by {x}."),
+            "report": (f"According to the report, {x} {v} {y}.", f"According to the report, {y} {v} {x}.",
+                       f"The report says {y} was {pp} by {x}."),
+            "cleft": (f"{cap(x)} is the one who {v} {y}.", f"{cap(y)} is the one who {v} {x}.",
+                      f"{cap(y)} got {pp} by {x}."),
+            "event": (f"At the event yesterday, {x} {v} {y}.", f"At the event yesterday, {y} {v} {x}.",
+                      f"{cap(y)} was {pp} by {x} at yesterday's event."),
+        }
+    frames = frames_for(x, y)
     k = r.choice(sorted(frames))
     an, co, pa = frames[k]
-    return k, an, co, pa, {"agent": x, "patient": y, "verb": v}
+    styled = frames_for(y, x)[k][2]  # passive wording with the roles swapped
+    return k, an, co, pa, {"agent": x, "patient": y, "verb": v, "contrast_styled": styled}
 
 
 def _names(r: random.Random):
@@ -174,7 +182,8 @@ def _names(r: random.Random):
         }
     k = r.choice(sorted(frames))
     an, co, pa = frames[k]
-    return f"{kind}_{k}", an, co, pa, {"x": x, "y": y, "kind": kind}
+    styled = pa.replace(x, y)  # paraphrase wording, the other name
+    return f"{kind}_{k}", an, co, pa, {"x": x, "y": y, "kind": kind, "contrast_styled": styled}
 
 
 def _quantifiers(r: random.Random):
@@ -191,23 +200,29 @@ def _quantifiers(r: random.Random):
     }
     k = r.choice(sorted(frames))
     an, co, pa = frames[k]
-    return f"{k}_{noun}", an, co, pa, {"q_anchor": qa, "q_contrast": qb}
+    styled = {"plain": f"{QUANT[qb][1]} {noun} {pred}.",
+              "report": f"According to the report, {QUANT[qb][1].lower()} {noun} {pred}.",
+              "today": f"{QUANT[qb][1]} {noun} {pred} today."}[k]
+    return f"{k}_{noun}", an, co, pa, {"q_anchor": qa, "q_contrast": qb, "contrast_styled": styled}
 
 
 def _topic(r: random.Random):
     a, b = r.sample(ACTIVITIES, 2)
-    frames = {
-        "weekend": (f"I spent the weekend {a}.", f"I spent the weekend {b}.", f"Over the weekend I was {a}."),
-        "hobby": (f"These days my main hobby is {a}.", f"These days my main hobby is {b}.",
-                  f"Lately I mostly spend my free time {a}."),
-        "plan": (f"Tomorrow I am going to try {a}.", f"Tomorrow I am going to try {b}.",
-                 f"My plan for tomorrow is {a}."),
-        "friend": (f"My friend is really into {a}.", f"My friend is really into {b}.",
-                   f"{a[0].upper() + a[1:]} is my friend's big passion."),
-    }
+
+    def frames_for(a, b):
+        return {
+            "weekend": (f"I spent the weekend {a}.", f"I spent the weekend {b}.", f"Over the weekend I was {a}."),
+            "hobby": (f"These days my main hobby is {a}.", f"These days my main hobby is {b}.",
+                      f"Lately I mostly spend my free time {a}."),
+            "plan": (f"Tomorrow I am going to try {a}.", f"Tomorrow I am going to try {b}.",
+                     f"My plan for tomorrow is {a}."),
+            "friend": (f"My friend is really into {a}.", f"My friend is really into {b}.",
+                       f"{a[0].upper() + a[1:]} is my friend's big passion."),
+        }
+    frames = frames_for(a, b)
     k = r.choice(sorted(frames))
     an, co, pa = frames[k]
-    return k, an, co, pa, {"a": a, "b": b}
+    return k, an, co, pa, {"a": a, "b": b, "contrast_styled": frames_for(b, a)[k][2]}
 
 
 CATEGORIES = {
