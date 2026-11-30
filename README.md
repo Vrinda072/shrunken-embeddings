@@ -55,7 +55,7 @@ at once on Kaggle with `kaggle_full_pipeline.ipynb`.
 | `05_error_analysis_and_baselines` | **Exp 3** sub-types (number ratio, negation polarity, quantifier pairs, person vs city); word-overlap and TF-IDF baselines incl. a lexical-control probe | `results/exp3_error_analysis.csv`, `results/baselines.csv` |
 | `06_nevir_real_text` | NevIR pairwise accuracy at every size (1,383 real cases) | `results/nevir.json` |
 | `07_figures_and_tables` | Paper figures (PDF + PNG) and LaTeX tables | `figures/`, `results/tables/` |
-| `08_controls_and_paired_stats` | Prefix vs random coordinates / random projection; pass-rate change with frame-bootstrap CIs; per-frame results; paired NevIR changes | `results/controls.csv`, `results/paired_stats.csv`, `results/per_frame.csv`, `results/nevir_controls.csv`, tables t5–t6 |
+| `08_controls_and_paired_stats` | Prefix vs random coordinates / random projection; pass-rate change with frame-bootstrap CIs; per-frame results; paired NevIR changes | `results/controls.csv`, `results/paired_stats.csv`, `results/per_frame.csv`, `results/nevir_controls.csv`, `results/nevir_prefix_vs_random.csv`, tables t5–t6 |
 | `09_balanced_and_fresh_numbers` | Style-matched contrasts (wording-controlled) with prefix and random-cut comparisons; fresh numbers set (digits vs words); lexical control | `results/balanced*.csv`, `results/fresh_numbers*.csv`, tables t7–t8 |
 | `kaggle_full_pipeline` | All of the above in one notebook on a Kaggle GPU, all five models | `shrunken_embeddings_outputs.zip` |
 
@@ -82,16 +82,19 @@ random Gaussian matrix (20 draws each). Notebook 08.
 Notebooks 08 (random-cut controls, paired statistics) and 09 (style-matched contrasts, fresh
 numbers set) are the checks behind these statements.
 
-1. **On real negation-sensitive search, 128 dimensions is safe and 32 is not.** NevIR
-   pairwise accuracy changes by −0.7 to −1.7 pp at 128 for four of five models (CIs include
-   zero; Arctic −2.2 pp, [−4.1, −0.1]), but drops 3.9–8.2 pp at 32 for every model
-   (EmbeddingGemma 21.5% → 14.3%, mxbai 19.8% → 11.6%). Per-query accuracy moves less
+1. **On real negation-sensitive search, changes at 128 dimensions are small and 32 clearly
+   hurts.** NevIR pairwise accuracy changes by −0.7 to −1.7 pp at 128 for four of five models
+   (paired intervals include zero, which shows no detectable change rather than equivalence;
+   Arctic −2.2 pp, [−4.1, −0.1]). At 32 it drops 2.2–8.2 pp for every model (EmbeddingGemma
+   21.5% → 14.3%, mxbai 19.8% → 11.6%, MiniLM 7.1% → 4.8%). Per-query accuracy moves less
    (e.g. EmbeddingGemma 59.3% → 56.1%). All models are below the 25% random baseline even at
    full size.
-2. **Matryoshka prefixes do not protect negation better than random cuts.** At 32 dimensions
-   random coordinates or projections match or beat the prefix on NevIR (EmbeddingGemma
-   14.3% vs 15.8–16.1%; mxbai 11.6% vs 14.4–15.3%), consistent with Takeshita et al.'s finding
-   that random truncation is surprisingly robust.
+2. **Matryoshka prefixes do not protect negation better than random cuts.** Paired on the same
+   NevIR cases, the prefix is never reliably better than a random projection of the same
+   embeddings. At 32 dimensions it is reliably worse for EmbeddingGemma (−1.8 pp,
+   [−3.5, −0.1]), mxbai (−3.7 pp, [−5.3, −2.1]) and MiniLM (−1.2 pp, [−2.3, −0.1]); at 128 no
+   difference is reliable (`results/nevir_prefix_vs_random.csv`). Consistent with Takeshita
+   et al. (Findings of EMNLP 2026).
 3. **Once wording is matched, the strong models are robust down to 32 dimensions — except
    for who-did-what.** With style-matched contrasts (paraphrase and contrast share wording,
    which brings the TF-IDF probe on roles and quantifiers from 100% to ~50%), EmbeddingGemma,
@@ -113,9 +116,9 @@ numbers set) are the checks behind these statements.
    the digits-vs-words test, CI [−20.9, 3.6]; −4.2 pp, [−9.9, −0.1], with both in words). It
    is reported as a lead, not a finding.
 
-**Related work.** Takeshita et al. (EMNLP 2025; arXiv 2605.16608) show that text embeddings
+**Related work.** Takeshita et al. (EMNLP 2025; Findings of EMNLP 2026) show that text embeddings
 are robust to random dimension removal and to truncation without Matryoshka training except
-under heavy truncation. NevIR (Weller et al., 2023) establishes the negation weakness of
+under heavy truncation. NevIR (Weller et al., EACL 2024) establishes the negation weakness of
 dense retrieval. This project adds a category-level view within each model, style-matched controls for
 wording, and a prefix-vs-random comparison on the same items.
 
@@ -141,7 +144,7 @@ downloaded from its source (MIT) and not redistributed here.
 
 ## Reproduce
 
-**Locally**
+**Locally** (models load at the revisions pinned in `models.json`)
 
 ```bash
 pip install -r requirements.txt
@@ -155,7 +158,7 @@ Then run `notebooks/01_…` to `09_…` in order (08 and 09 need the embeddings 
 1. Upload `notebooks/kaggle_full_pipeline.ipynb` as a new Kaggle notebook.
 2. Settings: Accelerator **GPU T4**, Internet **on**.
 3. Add a Hugging Face token as a Kaggle secret named `HF_TOKEN`.
-4. Run all (about 40–60 minutes), then download `shrunken_embeddings_outputs.zip`.
+4. Run all (about 60–90 minutes; it runs notebooks 01–09), then download `shrunken_embeddings_outputs.zip`.
 
 EmbeddingGemma is gated: the token's account must have accepted the Gemma licence on
 Hugging Face.
