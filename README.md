@@ -38,6 +38,8 @@ Built by `notebooks/01_build_test_set.ipynb` (300 items per category, seed 0).
 | minilm | sentence-transformers/all-MiniLM-L6-v2 | 384 | no (control) |
 
 Truncation = keep the first *d* numbers and re-normalise. Each model is run once.
+Exact Hugging Face revisions and prompts are recorded in `models.json`; library versions are
+pinned in `requirements.txt`.
 
 ## Notebooks
 
@@ -104,6 +106,25 @@ are robust to random dimension removal and to truncation without Matryoshka trai
 under heavy truncation. NevIR (Weller et al., 2023) establishes the negation weakness of
 dense retrieval. This project adds a category-level view within each model and a
 prefix-vs-random comparison on the same items.
+
+## Limitations
+
+- **Synthetic sentences.** The main test set comes from templates (4–30 sentence frames per
+  category), so results describe these sentence designs. Intervals resample frames to reflect
+  this, and NevIR and the fresh numbers set are the external and held-out checks.
+- **English only**, and short single sentences.
+- **Model-specific.** Five public encoders at fixed revisions; conclusions may not transfer to
+  other models. Comparing prefix truncation with random cuts of the *same* embeddings does not
+  show what Matryoshka training causes; that would need matched models trained with and
+  without it (as in Takeshita et al.).
+- **Cosine similarity only.** Other scoring functions or re-rankers were not tested.
+- **Fresh numbers set** has 112 items over 12 frames and should be checked by hand
+  (`data/numbers_fresh_review.csv`) before its results are treated as final.
+
+## Licence
+
+Code: MIT (`LICENSE`). The generated test sets in `data/` are released under CC BY 4.0. NevIR is
+downloaded from its source (MIT) and not redistributed here.
 
 ## Reproduce
 

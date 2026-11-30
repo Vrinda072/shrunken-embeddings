@@ -1,0 +1,32 @@
+{
+  "embeddinggemma": {
+    "hf_id": "google/embeddinggemma-300m",
+    "revision": "57c266a740f537b4dc058e1b0cda161fd15afa75",
+    "matryoshka_trained": true,
+    "prompt": "STS"
+  },
+  "qwen3": {
+    "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "matryoshka_trained": true,
+    "prompt": null
+  },
+  "mxbai": {
+    "hf_id": "mixedbread-ai/mxbai-embed-large-v1",
+    "revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
+    "matryoshka_trained": true,
+    "prompt": null
+  },
+  "arctic": {
+    "hf_id": "Snowflake/snowflake-arctic-embed-m-v1.5",
+    "revision": "e58a8f756156a1293d763f17e3aae643474e9b8a",
+    "matryoshka_trained": true,
+    "prompt": null
+  },
+  "minilm": {
+    "hf_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "matryoshka_trained": false,
+    "prompt": null
+  }
+}
