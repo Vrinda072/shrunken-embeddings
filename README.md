@@ -80,9 +80,10 @@ numbers, names and topic. Similarity-based tests are unaffected.
    passive paraphrase in 77–99% of role items, regardless of truncation. (An earlier probe
    result suggesting the information is "stored but hidden" did not survive the lexical
    control above.)
-4. **The same holds on real text.** On NevIR, EmbeddingGemma is steady down to 128 numbers
-   (21.5% → 19.8%) and then loses about a third (14.3% at 32). All models are below the
-   25% random baseline even at full size.
+4. **The same holds on real text, for all five models.** On NevIR, accuracy is roughly
+   steady down to 128 numbers and drops below it: EmbeddingGemma 21.5% → 19.8% (128) →
+   14.3% (32); mxbai 19.8% → 19.0% → 11.6%; Qwen3 13.2% → 12.5% → 9.3%; Arctic 14.9% →
+   12.7% → 9.4%. All models are below the 25% random baseline even at full size.
 
 ![NevIR pairwise accuracy vs embedding dimension](figures/nevir.png)
 
@@ -112,7 +113,7 @@ Hugging Face.
 - [x] Day 1: test set
 - [x] Day 2: embeddings at every size, 5 models
 - [x] Day 3: pass rate, search, probe, margin analysis
-- [x] Day 4: real-text check (NevIR; 3 of 5 models so far, disk space), figures
+- [x] Day 4: real-text check (NevIR, all 5 models), figures
 - [x] Experiments: frame-grouped CV, ablations, error analysis, baselines, tables
-- [ ] NevIR for mxbai and Qwen3
+- [x] Notebooks (01–07) and an all-in-one Kaggle notebook
 - [ ] Paper
