@@ -104,12 +104,4 @@ Then run `notebooks/01_…` to `07_…` in order.
 EmbeddingGemma is gated: the token's account must have accepted the Gemma licence on
 Hugging Face.
 
-## Status
 
-- [x] Day 1: test set
-- [x] Day 2: embeddings at every size, 5 models
-- [x] Day 3: pass rate, search, probe, margin analysis
-- [x] Day 4: real-text check (NevIR, all 5 models), figures
-- [x] Experiments: frame-grouped CV, ablations, error analysis, baselines, tables
-- [x] Notebooks (01–07) and an all-in-one Kaggle notebook
-- [ ] Paper
