@@ -6,7 +6,7 @@ import time
 
 import numpy as np
 
-from .common import MODEL_REGISTRY
+from .common import MODEL_REGISTRY, model_revision
 
 
 def embed_texts(model_name: str, texts: dict[str, list[str]], out_path: str, batch: int = 64):
@@ -20,7 +20,7 @@ def embed_texts(model_name: str, texts: dict[str, list[str]], out_path: str, bat
 
     hf_id, _, prompt = MODEL_REGISTRY[model_name]
     t0 = time.time()
-    model = SentenceTransformer(hf_id)
+    model = SentenceTransformer(hf_id, revision=model_revision(model_name))
     kw = {"prompt_name": prompt} if prompt and prompt in (model.prompts or {}) else {}
     out = {k: model.encode(v, batch_size=batch, normalize_embeddings=False, convert_to_numpy=True, **kw).astype(np.float32)
            for k, v in texts.items()}

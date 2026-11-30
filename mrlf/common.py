@@ -19,6 +19,15 @@ MODEL_REGISTRY = {
 }
 
 
+def model_revision(name, path="models.json"):
+    """Pinned Hugging Face revision (commit hash) for a model short name, from models.json."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    for candidate in (path, os.path.join(here, "..", path)):
+        if os.path.exists(candidate):
+            return json.load(open(candidate))[name]["revision"]
+    return None
+
+
 def load_items(path="data/items.jsonl"):
     return [json.loads(line) for line in open(path)]
 
