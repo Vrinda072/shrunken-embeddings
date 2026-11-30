@@ -69,8 +69,6 @@ numbers, names and topic. Similarity-based tests are unaffected.
 
 ## First findings
 
-![Margin retained vs embedding dimension](figures/margin_retained.png)
-
 1. **Down to ~128 numbers almost nothing is lost; below that, fine-grained meaning goes first.**
    At 32 numbers EmbeddingGemma keeps 40% of its negation margin vs 59% for topic; mxbai
    keeps 39% for quantifiers and 46% for negation; Qwen3 keeps only 6% for numbers.
@@ -84,8 +82,6 @@ numbers, names and topic. Similarity-based tests are unaffected.
    steady down to 128 numbers and drops below it: EmbeddingGemma 21.5% → 19.8% (128) →
    14.3% (32); mxbai 19.8% → 19.0% → 11.6%; Qwen3 13.2% → 12.5% → 9.3%; Arctic 14.9% →
    12.7% → 9.4%. All models are below the 25% random baseline even at full size.
-
-![NevIR pairwise accuracy vs embedding dimension](figures/nevir.png)
 
 ## Reproduce
 
