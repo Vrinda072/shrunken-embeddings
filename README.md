@@ -103,13 +103,15 @@ numbers set) are the checks behind these statements.
    10.7–55.7% of the time at full size, with little change under truncation.
 5. **Qwen3's "numbers" weakness is mostly digits versus words, not number values.** On the
    original triples Qwen3 passes 60.0% of number items (48.3% at 128, 43.0% at 32). On the
-   fresh set (112 items, 12 new frames) it passes 50.0% when a words paraphrase competes with
-   a digits contrast, but 98.2% when both are in words and 100% when both use digits.
-   Truncation adds a smaller, real drop (both in words: −6.2 pp at 32, CI [−11.7, −0.9]).
+   validated fresh set (70 items, 7 new frames) it passes only 44.3% when a words
+   paraphrase competes with a digits contrast, but 97.1% when both are in words and 100% when
+   both use digits. Truncation to 32 dimensions then adds a smaller, reliable drop: −8.6 pp
+   with both in words (CI [−17.1, −1.4]) and −7.1 pp with both in digits ([−14.3, −1.4]).
 6. **The earlier "prefix is worse than random" result for Qwen3 numbers is not confirmed.**
    On the original triples the prefix was 12.8–15.3 pp below a random projection; on the
-   fresh set the gap points the same way but its interval includes zero (−5.8 pp at 128,
-   CI [−15.3, 1.1]). It is reported as a lead, not a finding.
+   fresh set the gap points the same way but is mostly within noise (e.g. −6.6 pp at 128 in
+   the digits-vs-words test, CI [−20.9, 3.6]; −4.2 pp, [−9.9, −0.1], with both in words). It
+   is reported as a lead, not a finding.
 
 **Related work.** Takeshita et al. (EMNLP 2025; arXiv 2605.16608) show that text embeddings
 are robust to random dimension removal and to truncation without Matryoshka training except
@@ -128,8 +130,9 @@ wording, and a prefix-vs-random comparison on the same items.
   show what Matryoshka training causes; that would need matched models trained with and
   without it (as in Takeshita et al.).
 - **Cosine similarity only.** Other scoring functions or re-rankers were not tested.
-- **Fresh numbers set** has 112 items over 12 frames and should be checked by hand
-  (`data/numbers_fresh_review.csv`) before its results are treated as final.
+- **Fresh numbers set** is small: 70 validated items over 7 frames (of 112 generated;
+  decisions and reasons in `data/numbers_fresh_review.xlsx`). Rejected frames had a paraphrase
+  that added or narrowed meaning.
 
 ## Licence
 

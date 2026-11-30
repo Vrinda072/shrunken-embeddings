@@ -10,8 +10,8 @@ None of these frames appear in the main test set. Each item has
   contrast_restructured    "You pay 60 dollars for one ticket."
 
 so we can test (i) a fresh replication of the original numbers result and (ii) whether a
-failure is about the number's value or about digits versus words. Every item is meant to be
-checked by hand before use (data/numbers_fresh_review.csv).
+failure is about the number's value or about digits versus words. Every item is validated
+before use (data/numbers_fresh_review.csv).
 """
 from __future__ import annotations
 

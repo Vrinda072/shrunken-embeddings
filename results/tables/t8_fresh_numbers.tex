@@ -1,25 +1,25 @@
 \begin{table}
-\caption{Fresh numbers set (112 items, 12 new frames): pass rate at full size and at 128/32 dimensions for the learned prefix and a random projection (mean of 20).}
+\caption{Fresh numbers set (70 validated items, 7 new frames): pass rate at full size and at 128/32 dimensions for the learned prefix and a random projection (mean of 20).}
 \label{tab:t8_fresh_numbers}
 \begin{tabular}{llrrrrrrr}
 \toprule
 model & test & 128 prefix & 128 random_proj & 32 prefix & 32 random_proj & 64 prefix & 64 random_proj & full \\
 \midrule
-Arctic-Embed-M & both in words & 66.1 & 63.9 & 72.3 & 62.0 & 67.9 & 62.1 & 65.2 \\
-Arctic-Embed-M & both restructured, digits & 83.0 & 77.6 & 67.9 & 68.0 & 71.4 & 73.1 & 83.9 \\
+Arctic-Embed-M & both in words & 64.3 & 63.9 & 72.9 & 61.8 & 67.1 & 61.4 & 62.9 \\
+Arctic-Embed-M & both restructured, digits & 74.3 & 70.6 & 62.9 & 61.7 & 65.7 & 66.6 & 75.7 \\
 Arctic-Embed-M & original style (P=words, C=anchor wording) & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
-EmbeddingGemma & both in words & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
+EmbeddingGemma & both in words & 100.0 & 100.0 & 100.0 & 99.9 & 100.0 & 100.0 & 100.0 \\
 EmbeddingGemma & both restructured, digits & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
-EmbeddingGemma & original style (P=words, C=anchor wording) & 100.0 & 100.0 & 100.0 & 99.6 & 100.0 & 100.0 & 100.0 \\
-MiniLM-L6$^\dagger$ & both in words & 89.3 & 90.7 & 79.5 & 81.7 & 88.4 & 88.2 & 92.0 \\
-MiniLM-L6$^\dagger$ & both restructured, digits & 100.0 & 99.0 & 98.2 & 96.7 & 100.0 & 98.3 & 99.1 \\
-MiniLM-L6$^\dagger$ & original style (P=words, C=anchor wording) & 32.1 & 25.7 & 41.1 & 26.5 & 35.7 & 27.0 & 26.8 \\
-mxbai-large & both in words & 92.0 & 93.8 & 86.6 & 88.3 & 87.5 & 91.3 & 94.6 \\
-mxbai-large & both restructured, digits & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 99.9 & 100.0 \\
-mxbai-large & original style (P=words, C=anchor wording) & 64.3 & 65.5 & 68.8 & 65.7 & 65.2 & 64.8 & 65.2 \\
-Qwen3-Emb-0.6B & both in words & 95.5 & 98.2 & 92.0 & 93.6 & 94.6 & 96.8 & 98.2 \\
-Qwen3-Emb-0.6B & both restructured, digits & 100.0 & 99.6 & 95.5 & 96.8 & 98.2 & 99.0 & 100.0 \\
-Qwen3-Emb-0.6B & original style (P=words, C=anchor wording) & 43.8 & 49.6 & 42.0 & 47.3 & 42.0 & 48.6 & 50.0 \\
+EmbeddingGemma & original style (P=words, C=anchor wording) & 100.0 & 100.0 & 100.0 & 99.4 & 100.0 & 100.0 & 100.0 \\
+MiniLM-L6$^\dagger$ & both in words & 88.6 & 89.7 & 78.6 & 83.6 & 87.1 & 88.7 & 88.6 \\
+MiniLM-L6$^\dagger$ & both restructured, digits & 100.0 & 100.0 & 98.6 & 98.4 & 100.0 & 99.7 & 100.0 \\
+MiniLM-L6$^\dagger$ & original style (P=words, C=anchor wording) & 40.0 & 35.8 & 44.3 & 34.5 & 44.3 & 35.5 & 35.7 \\
+mxbai-large & both in words & 94.3 & 94.6 & 90.0 & 90.6 & 91.4 & 92.8 & 95.7 \\
+mxbai-large & both restructured, digits & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
+mxbai-large & original style (P=words, C=anchor wording) & 74.3 & 71.4 & 77.1 & 69.7 & 72.9 & 70.2 & 71.4 \\
+Qwen3-Emb-0.6B & both in words & 92.9 & 97.1 & 88.6 & 92.2 & 92.9 & 95.5 & 97.1 \\
+Qwen3-Emb-0.6B & both restructured, digits & 100.0 & 99.4 & 92.9 & 95.5 & 97.1 & 98.5 & 100.0 \\
+Qwen3-Emb-0.6B & original style (P=words, C=anchor wording) & 37.1 & 43.8 & 38.6 & 40.6 & 34.3 & 42.6 & 44.3 \\
 \bottomrule
 \end{tabular}
 \end{table}
