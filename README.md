@@ -145,7 +145,7 @@ pip install -r requirements.txt
 hf download orionweller/NevIR --repo-type dataset --local-dir data/nevir
 ```
 
-Then run `notebooks/01_…` to `09_…` in order (08 and 09 need the embeddings from 02; 09 also needs `embeddings/extra/`, built by `mrlf.embedding.embed_texts`).
+Then run `notebooks/01_…` to `09_…` in order (08 and 09 need the embeddings from 02; 09 embeds its extra sentences itself and caches them in `embeddings/extra/`).
 
 **On Kaggle (recommended: free GPU, all five models)**
 
