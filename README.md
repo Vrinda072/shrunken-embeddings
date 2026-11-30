@@ -56,6 +56,7 @@ at once on Kaggle with `kaggle_full_pipeline.ipynb`.
 | `06_nevir_real_text` | NevIR pairwise accuracy at every size (1,383 real cases) | `results/nevir.json` |
 | `07_figures_and_tables` | Paper figures (PDF + PNG) and LaTeX tables | `figures/`, `results/tables/` |
 | `08_controls_and_paired_stats` | Prefix vs random coordinates / random projection; pass-rate change with frame-bootstrap CIs; per-frame results; paired NevIR changes | `results/controls.csv`, `results/paired_stats.csv`, `results/per_frame.csv`, `results/nevir_controls.csv`, tables t5–t6 |
+| `09_balanced_and_fresh_numbers` | Style-matched contrasts (wording-controlled) with prefix and random-cut comparisons; fresh numbers set (digits vs words); lexical control | `results/balanced*.csv`, `results/fresh_numbers*.csv`, tables t7–t8 |
 | `kaggle_full_pipeline` | All of the above in one notebook on a Kaggle GPU, all five models | `shrunken_embeddings_outputs.zip` |
 
 Shared code (test-set generator, truncation, pair features, splits) is in `mrlf/`;
@@ -78,34 +79,43 @@ points (pp) under prefix truncation, with 95% cluster-bootstrap intervals over s
 Controls: the same full-size embeddings cut to *k* random coordinates or projected with a
 random Gaussian matrix (20 draws each). Notebook 08.
 
-1. **Numbers in Qwen3 are the clear exception, and the learned prefix is the problem.**
-   Qwen3's number pass rate falls from 60.0% to 48.3% at 128 dimensions (−11.7 pp,
-   CI [−20.3, −3.8]) and 43.0% at 32 (−17.0 pp, [−31.5, −3.4]). A random projection of the
-   same embeddings to 128 or 32 dimensions keeps ~58–63%: the prefix is 12.8 pp
-   ([−21.3, −4.7]) and 15.3 pp ([−27.2, −4.1]) worse than cutting at random.
-2. **On real negation-sensitive search, 128 dimensions is safe and 32 is not.** NevIR
+Notebooks 08 (random-cut controls, paired statistics) and 09 (style-matched contrasts, fresh
+numbers set) are the checks behind these statements.
+
+1. **On real negation-sensitive search, 128 dimensions is safe and 32 is not.** NevIR
    pairwise accuracy changes by −0.7 to −1.7 pp at 128 for four of five models (CIs include
    zero; Arctic −2.2 pp, [−4.1, −0.1]), but drops 3.9–8.2 pp at 32 for every model
    (EmbeddingGemma 21.5% → 14.3%, mxbai 19.8% → 11.6%). Per-query accuracy moves less
-   (e.g. EmbeddingGemma 59.3% → 56.1%).
-3. **Matryoshka prefixes do not protect negation better than random cuts.** At 32 dimensions
+   (e.g. EmbeddingGemma 59.3% → 56.1%). All models are below the 25% random baseline even at
+   full size.
+2. **Matryoshka prefixes do not protect negation better than random cuts.** At 32 dimensions
    random coordinates or projections match or beat the prefix on NevIR (EmbeddingGemma
    14.3% vs 15.8–16.1%; mxbai 11.6% vs 14.4–15.3%), consistent with Takeshita et al.'s finding
    that random truncation is surprisingly robust.
-4. **On the controlled triples, most categories barely change.** For EmbeddingGemma and
-   mxbai, pass rates at 32 dimensions are within 4 pp of full size in every category; the
-   largest drop is EmbeddingGemma negation (−3.7 pp, CI [−13.2, 0.0]). Cosine *margins*
-   shrink steadily (notebooks 03 and 07), but most items do not flip.
-5. **Who-did-what fails at every size.** Cosine prefers the role-swapped sentence over the
-   passive paraphrase in 77–99% of role items regardless of truncation. (A probe result
-   suggesting this information is "stored but hidden" did not survive the lexical control.)
-6. **All models are below the 25% random baseline on NevIR even at full size.**
+3. **Once wording is matched, the strong models are robust down to 32 dimensions — except
+   for who-did-what.** With style-matched contrasts (paraphrase and contrast share wording,
+   which brings the TF-IDF probe on roles and quantifiers from 100% to ~50%), EmbeddingGemma,
+   mxbai and Qwen3 stay at ≥ 93.7% in every category except roles at every size tested.
+   Arctic is the exception: its number pass rate falls from 84.7% to 73.7% at 32 dimensions
+   (−11.0 pp, CI [−17.1, −4.2]).
+4. **Who-did-what fails at every size, and it is not a wording artefact.** Even when both the
+   paraphrase and the role-swapped contrast are passive, models pick the right one only
+   10.7–55.7% of the time at full size, with little change under truncation.
+5. **Qwen3's "numbers" weakness is mostly digits versus words, not number values.** On the
+   original triples Qwen3 passes 60.0% of number items (48.3% at 128, 43.0% at 32). On the
+   fresh set (112 items, 12 new frames) it passes 50.0% when a words paraphrase competes with
+   a digits contrast, but 98.2% when both are in words and 100% when both use digits.
+   Truncation adds a smaller, real drop (both in words: −6.2 pp at 32, CI [−11.7, −0.9]).
+6. **The earlier "prefix is worse than random" result for Qwen3 numbers is not confirmed.**
+   On the original triples the prefix was 12.8–15.3 pp below a random projection; on the
+   fresh set the gap points the same way but its interval includes zero (−5.8 pp at 128,
+   CI [−15.3, 1.1]). It is reported as a lead, not a finding.
 
 **Related work.** Takeshita et al. (EMNLP 2025; arXiv 2605.16608) show that text embeddings
 are robust to random dimension removal and to truncation without Matryoshka training except
 under heavy truncation. NevIR (Weller et al., 2023) establishes the negation weakness of
-dense retrieval. This project adds a category-level view within each model and a
-prefix-vs-random comparison on the same items.
+dense retrieval. This project adds a category-level view within each model, style-matched controls for
+wording, and a prefix-vs-random comparison on the same items.
 
 ## Limitations
 
@@ -135,7 +145,7 @@ pip install -r requirements.txt
 hf download orionweller/NevIR --repo-type dataset --local-dir data/nevir
 ```
 
-Then run `notebooks/01_…` to `07_…` in order.
+Then run `notebooks/01_…` to `09_…` in order (08 and 09 need the embeddings from 02; 09 also needs `embeddings/extra/`, built by `mrlf.embedding.embed_texts`).
 
 **On Kaggle (recommended: free GPU, all five models)**
 
